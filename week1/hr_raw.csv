@@ -1,0 +1,526 @@
+﻿Employee_ID,Full_Name,Gender,Date_of_Birth,Age,Department,Job_Level,Location,Hire_Date,Exit_Date,Employment_Status,Annual_Salary_INR,Performance_Rating,Training_Hours,Absent_Days,Engagement_Score,Email
+EMP0396,Aarav Shaikh,Female,1971-03-22,55.0,Human Resources,Junior,Hyderabad,19-May-2017,,Active,510000,3,2,6,8.0,aarav.shaikh396@example.com
+ emp0174,Joel Patel,Female,1971-11-03,55.0,Engg,Mid,Mumbai,09-Oct-2015,,Active,1010000,3,46,10,9.7,joel.patel174@example.com
+EMP0163,Vivaan Joshi,M,1978-09-01,48.0,Marketing,Junior,Bengaluru,2015-03-06,,Active,490000,4,75,10,5.5,vivaan.joshi163@example.com
+EMP0102,Priya Mehta,Female,15/11/1969,57.0,Ops,Junior,New Delhi,02-Jan-2024,18-Jul-2026,Exited,406000,N/A,4,7,5.1,priya.mehta102@example.com
+EMP0362,Isha Sharma,Male,08/04/1978,48.0,Sales,Junior,Mumbai,30/08/2025,,Active,490000,N/A,46,8,3.5,isha.sharma362@example.com
+EMP0309,Isha Sharma,F,1995-04-19,31.0,Sales,Senior,Delhi,2022-05-21,,Active,1679000,4,26,4,,isha.sharma309@example.com
+EMP0133,Maria Fernandes,,05/03/1995,31.0,Finance,Manager,Bengaluru,25-Dec-2020,2023-09-15,Exited,2372000,4,67,7,10.0,maria.fernandes133@example.com
+EMP0004,Tara Singh,Female,04/01/1984,42.0,Marketing,Mid,Mumbai,2022-05-06,,Active,1061000,4,11,7,6.1,tara.singh4@example.com
+EMP0465,Priya Gupta,Female,25/08/1997,29.0,operations ,Manager,Delhi,05-Dec-2024,,Active,2088000,4,54,6,,priya.gupta465@example.com
+EMP0119,Arjun Gupta,Male,18-Dec-1993,32.0,Marketing,Mid,Mumbai,2024-06-12,,Active,921000,3,1,4,8.2,arjun.gupta119@example.com
+EMP0066,  ROHAN IYER ,Male,23-Nov-1968,58.0,Operations,Junior,Hyderabad,15/03/2018,,Active,491000,4,5,6,5.9,rohan.iyer66@example.com
+EMP0342,Farhan Mehta, Male,18/11/1994,32.0,Marketing,Mid,pune ,31-May-2025,,Active,834000,4,71,5,7.4,farhan.mehta342@example.com
+EMP0434,Isha Nair,Male,25/06/1968,58.0,SALES,Junior,Hyderabad,06-May-2015,,Active,447000,5,16,5,4.9,isha.nair434@example.com
+EMP0314,Saanvi Khan,Female,06-Aug-1991,35.0,Engg,Mid,Delhi,21/05/2016,,Active,"₹1,029,000",3,68,7,7.4,null
+EMP0247,Aditya Sharma,F,1993-05-01,33.0,Engineering,Senior,Hyderabad,05/03/2017,27/02/2019,Exited,1483000,3,-,4,5.3,aditya.sharma247@example.com
+EMP0052,  TARA BOSE ,Male,27-Mar-1997,29.0,Engineering,Senior,Pune,18-Dec-2024,2010-01-01,Exited,1966000,3,65,9,6.8,tara.bose52@example.com
+EMP0284,Isha Kulkarni,Male,17/09/1994,32.0,Fin,Manager,Bengaluru,25/09/2017,,Active,2650000,4,71,1,5.4,isha.kulkarni284@example.com
+EMP0386,Ananya Gupta,Male,22-Nov-2000,26.0,Engineering,Manager,Delhi,2023-07-29,,Active,2945000,N/A,45,9,,ananya.gupta386@example.com
+EMP0116,Farhan Reddy,Female,31/12/1999,26.0,Operations,Senior,Pune,21/07/2021,,Active,1470000,4,38,4,5.7,farhan.reddy116@example.com
+EMP0139,Zoya Shaikh, Male,1969-10-03,57.0,Engineering,Mid,Delhi,2013-06-10,,Active,944000,null,28,5,3.5,zoya.shaikh139@example.com
+EMP0245,Kabir Nair,Male,1991-12-30,34.0,Mktg,Manager,Pune,2016-06-17,,Active,2648000,4,55,6,6.9,kabir.nair245@example.com
+EMP0282,  MEERA BOSE ,Male,07/06/2000,26.0,Operations,Junior,mumbai,27-Aug-2022,,Active,"₹506,000",3,12,6,7.2,meera.bose282@example.com
+EMP0090,Priya Das,Female,1989-04-12,37.0,Operations,Senior,Delhi,18/04/2015,,Active,1525000,3,32,7,7.1,priya.das90@example.com
+EMP0281,Joel Sharma,N/A,1984-08-06,42.0,Sales,Junior,Pune,26/04/2018,2024-11-01,Exited,651000,5,17,7,7.2,joel.sharma281@example.com
+EMP0319,Diya Iyer,Male,2001-05-13,25.0,Engineering,Junior,New Delhi,2024-01-08,,Active,524000,5,75,8,-,diya.iyer319@example.com
+EMP0436,Farhan Patel,Non-binary,07/08/1977,49.0,Engineering,Mid,Hyderabad,2014-04-03,,Active,998000,5,75,3,6.3,farhan.patel436@example.com
+EMP0307,Maria Patel,Female,01-Mar-1972,54.0,-,Junior,Hyderabad,2017-01-21,29-Aug-2022,Exited,492000,1,35,7,8.0,maria.patel307@example.com
+EMP0118,Farhan Iyer,F,05/05/1991,35.0,Sales,Junior,Bengaluru,11/02/2020,2022-03-06,Exited,482000,1,42,4,9.2,farhan.iyer118@example.com
+EMP0217,Riya Das,Male,30-Apr-2000,26.0,Engineering,Mid,Hyderabad,14-Mar-2023,2024-09-19,Exited,896000,3,43,2,4.0,riya.das217@example.com
+EMP0446,Aditya Nair,Male,1987-05-17,39.0,Sales,Senior,Mumbai,09-May-2014,,Active,1897000,0,11,13,5.7,aditya.nair446@example.com
+EMP0272,Ishaan Nair,Female,1973-02-23,53.0,Human Resources,Junior,Delhi,24-Jul-2018,,Active,586000,4,4,3,7.3,ishaan.nair272@example.com
+EMP0024,Diya Sharma,Female,17/04/1991,35.0,Sales,Junior,Bengaluru,01/09/2013,,Active,452000,,41,6,7.0,diya.sharma24@example.com
+EMP0271,Ishaan Kulkarni,Female,30/06/1970,56.0,Engineering,Junior,Bengaluru,26-Nov-2021,,Active,576000,3,11,8,,ishaan.kulkarni271@example.com
+EMP0351,Diya Shaikh,Female,1991-02-05,35.0,Engineering,Manager,mumbai,2015-04-26,,Active,"₹2,397,000",3,53,5,8.3,diya.shaikh351@example.com
+EMP0189,Neil Patel,Male,23-Mar-1979,47.0,Engineering,Junior,Delhi,28-Nov-2019,,Active,"₹516,000",4,null,5,5.8,neil.patel189@example.com
+EMP0014,Zoya Kulkarni,N/A,1970-11-12,56.0,Sales,Mid,Mumbai,03-Nov-2022,12/09/2024,Exited,865000,3,41,5,5.2,zoya.kulkarni14@example.com
+EMP0098,Tara Mehta,Female,1981-08-25,45.0,Engineering,Junior,Delhi,28/11/2017,,Active,503000,N/A,13,6,5.6,tara.mehta98@example.com
+EMP0155,Farhan Bose,Female,1991-09-24,35.0,Engineering,Mid,Pune,2019-12-29,,Active,793000,4,66,15,3.9,farhan.bose155@example.com
+EMP0166,Tara Fernandes,female,12-May-2000,26.0,,Mid,mumbai,23/10/2024,,Active,950000,3,63,4,6.9,tara.fernandes166@example.com
+EMP0033,Neil Mehta,Male,23/07/1973,53.0,Operations,Junior,Delhi,16/02/2018,,Active,580000,2,40,5,5.4,neil.mehta33@example.com
+EMP0221,Diya Khan,Female,1976-06-10,50.0,Human Resources,Junior,Hyderabad,2018-03-29,,Active,99999999,5,29,8,8.7,diya.khan221@example.com
+EMP0391,Maria Shaikh,Female,1976-08-28,50.0,Operations,Mid,Delhi,03-Aug-2023,,Active,1202000,null,51,5,5.8,maria.shaikh391@example.com
+EMP0425,Neil Iyer, Male,04/11/1997,29.0,Marketing,Junior,Hyderabad,21-Jun-2025,,Active,571000,4,54,400,6.6,neil.iyer425@example.com
+EMP0345,Isha Joshi,Female,16/09/1968,58.0,Engineering,Junior,Bengaluru,14/06/2022,,Active,99999999,3,63,2,7.3,isha.joshi345@example.com
+EMP0203,Ishaan Shaikh,female,1978-01-13,48.0,Finance,Senior,Pune,02/10/2025,,Active,1472000,1,36,8,7.7,ishaan.shaikh203@example.com
+EMP0056,Meera Fernandes,F,29/05/1971,55.0,Sales,Junior,Mumbai,10/08/2014,2025-01-18,Exited,559000,4,19,5,5.5,meera.fernandes56@example.com
+EMP0329,Ananya Gupta, Male,21/05/1977,49.0,operations ,Senior,Bengaluru,29-Jul-2020,18/05/2026,Exited,1693000,3,40,6,5.2,ananya.gupta329@example.com
+EMP0051,Ananya Gupta, Male,1994-03-20,32.0,Engineering,Junior,Pune,28-May-2025,,Active,471000,10,77,11,5.1,ananya.gupta51@example.com
+EMP0323,Neil Das,Male,15-Jan-1969,57.0,engineering,Junior,Hyderabad,18-Dec-2024,,Active,615000,3,33,7,6.7,neil.das323@example.com
+EMP0026,Priya Kulkarni,Female,27-Jul-1988,5,Operations,Senior,Pune,16/02/2026,,Active,"₹1,545,000",4,68,3,6.7,priya.kulkarni26@example.com
+EMP0381,Arjun Kulkarni,M,12-Jan-1979,47.0,Sales,Junior,BENGALURU,2024-06-08,2026-02-13,Exited,390000,5,5,5,5.3,arjun.kulkarni381@example.com
+EMP0328,Meera Bose,male,09/08/1995,31.0,Sales,Junior,Mumbai,16-Oct-2016,,Active,-50000,4,10,10,8.7,meera.bose328@example.com
+ emp0255,Farhan Singh,Male,1985-05-10,41.0,Engineering,Senior,Bengaluru,16/02/2025,01/07/2025,Exited,N/A,4,59,6,7.5,farhan.singh255@example.com
+EMP0413,Riya Shaikh,Female,02/09/2000,26.0,operations ,Mid,Pune,22/04/2023,,Active,982000,3,79,5,6.5,riya.shaikh413@@example.com
+EMP0383,Aditya Das,Female,01/06/1974,52.0,Engineering,Manager,Bengaluru,2016-06-09,2016-09-25,Exited,2893000,4,62,5,7.0,aditya.das383@example.com
+EMP0464,Joel Das,Female,13-Oct-1983,43.0,Sales,Mid,Delhi,2020-07-26,2025-06-21,Exited,1011000,5,31,7,7.6,joel.das464@example.com
+EMP0448,Ananya Shaikh,Female,02/03/1982,44.0,Operations,Junior,Delhi,17-Jun-2014,,Active,493000,4,76,2,N/A,ananya.shaikh448@example.com
+EMP0402,Neil Shaikh,Female,27-Apr-1996,30.0,Engineering,Manager,Mumbai,14/10/2020,,Active,2636000,-,,4,7.7,neil.shaikh402@example.com
+EMP0275,Aarav Joshi,Male,1969-04-20,57.0,Operations,Junior,Mumbai,19/08/2013,2010-01-01,Exited,527000,4,27,8,7.9,aarav.joshi275@example.com
+EMP0147,Joel Bose,Male,2001-08-29,25.0,Sales,Mid,Mumbai,15-Nov-2024,,Active,851000,5,2,7,5.9,joel.bose147@example.com
+EMP0432,Aarav Khan,Male,08-Apr-1990,36.0,Engineering,Mid,Hyderabad,09-Aug-2022,,Active,977000,3,67,8,8.0,aarav.khan432@example.com
+EMP0257,Zoya Patel,FEMALE ,1970-11-04,56.0,Finance,Mid,Hyderabad,06/06/2014,,Active,858000,1,15,7,9.3,zoya.patel257@example.com
+EMP0041,Meera Sharma,Female,11-Sep-2000,26.0,Operations,Mid,Delhi,2024-11-06,,Active,803000,3,60,9,8.1,meera.sharma41@example.com
+EMP0325,Saanvi Iyer,Female,11/01/1983,43.0,engineering,Junior,pune ,19-Feb-2014,,Active,450000,3,34,8,4.8,saanvi.iyer325@example.com
+EMP0474,Farhan Nair,Male,24-Jul-1989,37.0,engineering,Manager,Hyd,05/07/2026,,Active,N/A,4,46,5,6.5,farhan.nair474@example.com
+EMP0244,Kabir Sharma,Female,1970-05-31,56.0,Operations,Mid,Pune,20-May-2015,,Active,892000,4,2,3,5.0,kabir.sharma244@example.com
+EMP0260,Priya Mehta,Female,08/11/1989,37.0,Marketing,Junior,Pune,24-Aug-2014,,Active,410000,,30,2,null,priya.mehta260@example.com
+EMP0083,  ANANYA REDDY ,Male,30-Mar-1978,48.0,Engineering,Manager,mumbai,13-Sep-2017,,Active,2608000,4,75,7,6.2,ananya.reddy83@example.com
+EMP0249,  DIYA DAS ,Male,01/09/1983,null,Operations,Senior,Mumbai,17-Nov-2019,,Active,-,4,38,3,null,diya.das249@example.com
+EMP0222,Maria Khan,M,1999-09-03,27.0,Engineering,Junior,Bengaluru,2022-10-23,,Active,"₹447,000",4,1,2,7.7,maria.khan222@example.com
+EMP0218,Ananya Reddy,Male,1986-04-11,N/A,Sales,Mid,Pune,21-Nov-2012,19-Mar-2022,Exited,"₹805,000",4,14,-3,6.7,ananya.reddy218@example.com
+EMP0114,Riya Reddy,M,1983-06-11,43.0,Engineering,Mid,Mumbai,2013-03-21,,Active,"₹965,000",1,24,7,2.4,riya.reddy114@example.com
+EMP0341,Meera Mehta,F,29/04/1992,34.0,Sales,Mid,Hyd,20-May-2021,,Active,859000,4,24,5,6.3,meera.mehta341@example.com
+EMP0471,Isha Singh,Female,31/01/1978,48.0,Engineering,Mid,Pune,08-Nov-2016,,Active,"₹853,000",3,null,9,3.2,isha.singh471@example.com
+EMP0233,Maria Khan,Female,27/05/1979,47.0,Sales,Junior,Bombay,2013-04-29,,Active,422000,2,N/A,3,5.7,maria.khan233@example.com
+EMP0214,Meera Patel,female,1995-09-12,31.0,Sales,Junior,Mumbai,2021-01-26,,Active,583000,4,61,4,7.3,meera.patel214@example.com
+EMP0489,Zoya Iyer,FEMALE ,22-Mar-1975,51.0,Finance,Mid,Bangalore,19-May-2016,17-Feb-2025,Exited,1014000,4,13,5,7.8,zoya.iyer489@example.com
+EMP0188,Saanvi Kulkarni,Female,13/02/1999,27.0,Engineering,Mid,Delhi,2023-07-23,,Active,843000,2,N/A,6,7.2,saanvi.kulkarni188@example.com
+EMP0335,Meera Bose,Female,1988-01-29,38.0,Engineering,Senior,Delhi,2012-10-14,,Active,1638000,3,61,8,7.4,meera.bose335@example.com
+EMP0237,Neil Mehta,Female,18-Mar-1994,32.0,Sales,Junior,Hyderabad,19-Jul-2022,,Active,574000,3,25,7,6.8,neil.mehta237@example.com
+EMP0160,Meera Mehta,Female,25-Apr-1998,28.0,Engineering,Junior,Pune,08/07/2024,,Active,529000,3,4,6,5.8,meera.mehta160@example.com
+EMP0360,Isha Das,female,1973-12-29,52.0,Engineering,Mid,Pune,04/01/2017,03/08/2019,Exited,976000,2,8,6,-,isha.das360@example.com
+EMP0238,Vivaan Fernandes,Female,20-Feb-1974,52.0,operations ,Manager,Pune,2021-10-24,,Active,2549000,5,68,6,-,vivaan.fernandes238@example.com
+EMP0180,Vivaan Kulkarni,Female,12/04/1971,55.0,Mktg,Senior,Mumbai,2024-09-30,,Active,1548000,3,49,6,8.4,vivaan.kulkarni180@example.com
+EMP0091,Rohan Nair,Female,20/06/1978,48.0,Sales,Junior,Bangalore,2022-05-16,,Active,519000,0,8,6,3.6,rohan.nair91@example.com
+EMP0290,Priya Joshi,Male,18-Jun-1984,42.0,Finance,Mid,pune ,24-Apr-2017,,Active,,4,52,5,5.8,priya.joshi290@example.com
+EMP0423,Maria Reddy,M,16/06/1985,41.0,Engg,Senior,Hyderabad,25/10/2025,,Active,1811000,4,75,4,7.7,maria.reddy423@example.com
+EMP0061,Rohan Bose,Male,1977-06-06,49.0,Sales,Senior,Pune,20-Jul-2026,,Active,1945000,4,76,9,6.8,rohan.bose61@example.com
+EMP0236,Isha Khan,N/A,14/12/1976,49.0,Marketing,Junior,Hyd,11/10/2014,2026-01-27,Exited,553000,2,20,9,7.5,isha.khan236@example.com
+EMP0479,Zoya Khan,Non-binary,20-Jul-1975,51.0,Engineering,Mid,Hyd,09-Dec-2017,,Active,886000,5,56,7,6.7,zoya.khan479@example.com
+EMP0352,Maria Mehta,Male,1984-05-16,42.0,Marketing,Junior,Mumbai,02/02/2022,,Active,568000,4,30,6,,maria.mehta352@example.com
+EMP0444,Arjun Bose,Male,11-Sep-1990,36.0,Operations,Mid,Mumbai,17-May-2016,,Active,751000,4,24,7,6.9,arjun.bose444@example.com
+EMP0246,Zoya Iyer,Male,1970-05-13,56.0,Operations,Mid,Bombay,18-Jun-2015,,Active,947000,3,75,5,8.7,zoya.iyer246@example.com
+EMP0317,Tara Khan,Female,1999-07-31,27.0,Sales,Mid,Pune,2023-04-01,,Active,819000,3,24,4,6.1,tara.khan317@example.com
+EMP0486,Riya Iyer,Male,13/08/1981,45.0,Operations,Manager,Pune,2012-12-28,,Active,2599000,1,36,3,9.5,
+EMP0370,Farhan Nair,FEMALE ,1996-08-24,30.0,Human Resources,Mid,Hyderabad,08-May-2022,02-Jan-2024,Exited,1090000,3,2,8,7.8,farhan.nair370@example.com
+EMP0121,Aditya Kulkarni,Male,09/02/1968,58.0,Engg,Junior,pune ,14/01/2019,,Active,595000,3,4,6,6.7,aditya.kulkarni121@example.com
+EMP0469,Priya Bose,Female,03-May-1985,null,Sales,Senior,mumbai,21/01/2026,,Active,1513000,5,72,10,8.3,priya.bose469@example.com
+EMP0377,Ananya Fernandes,Female,23/09/1990,36.0,Sales,Senior,mumbai,23/10/2015,06/11/2016,Exited,"₹1,585,000",3,37,6,9.3,ananya.fernandes377@example.com
+EMP0110,Meera Sharma, Male,22/11/1978,48.0,Sales,Mid,Bengaluru,07-Mar-2013,,Active,"₹1,060,000",3,34,4,6.8,meera.sharma110@example.com
+EMP0146,  ISHAAN DAS ,Female,16-Dec-1980,45.0,Sales,Manager,Mumbai,2019-05-30,,Active,N/A,7,66,5,6.6,ishaan.das146@example.com
+EMP0165,Isha Khan,Female,25/08/1976,50.0,Human Resources,Mid,Hyderabad,17/05/2018,,Active,825000,5,4,7,8.3,isha.khan165@example.com
+EMP0174,Joel Patel,Female,1971-11-03,55.0,Engg,Mid,Mumbai,09-Oct-2015,,Active,1010000,3,46,10,9.7,joel.patel174@example.com
+EMP0389,Saanvi Sharma,Female,11/08/2001,25.0,Human Resources,Manager,Hyderabad,19-Mar-2025,,Active,2618000,0,54,7,5.3,saanvi.sharma389@example.com
+EMP0031,Tara Das,FEMALE ,10-Oct-1984,42.0,Engg,Junior,Mumbai,2012-10-26,,Active,"₹527,000",3,59,5,5.7,tara.das31@example.com
+EMP0023,Priya Shaikh,Male,06/01/1973,53.0,marketing,Manager,Bengaluru,21/02/2020,,Active,2163000,4,49,7,9.2,priya.shaikh23@example.com
+EMP0279,Kabir Sharma,female,29-Aug-1975,51.0,Sales,Senior,Bengaluru,2017-05-10,2020-03-16,Exited,1299000,2,49,8,8.1,kabir.sharma279@example.com
+EMP0032,Arjun Fernandes,Male,23-Jan-1972,54.0,Sales,Junior,New Delhi,2019-05-12,,Active,"₹528,000",4,60,2,7.3,arjun.fernandes32@example.com
+EMP0358,Aarav Kulkarni,Male,01/11/1979,47.0,Marketing,Senior,Mumbai,2022-01-11,2022-07-04,Exited,1253000,10,78,9,null,aarav.kulkarni358@example.com
+EMP0021,Kabir Fernandes,Male,30-Aug-1972,54.0,Finance,Manager,Delhi,26-Jun-2014,,Active,2108000,3,58,5,7.3,kabir.fernandes21@example.com
+EMP0487,Priya Shaikh,Male,05/12/1991,34.0,Engineering,Mid,Pune,02-Nov-2025,,Active,977000,4,51,5,6.1,priya.shaikh487@example.com
+EMP0053,Riya Das,Female,18-May-1981,45.0,Ops,Junior,Mumbai,15-Nov-2016,,Active,441000,2,,5,6.7,riya.das53@example.com
+EMP0071,Aarav Kulkarni,,26-Sep-1991,213,SALES,Mid,Hyderabad,15-Jul-2026,2026-11-30,Exited,"₹900,000",5,77,6,10.0,aarav.kulkarni71@example.com
+EMP0274,Diya Iyer,Female,1995-11-24,31.0,Marketing,Mid,Mumbai,07/11/2025,,Active,985000,3,33,4,6.5,
+EMP0229,Diya Mehta,FEMALE ,1996-07-05,30.0,null,Mid,Delhi,2025-12-23,,Active,944000,2,10,12,6.5,diya.mehta229@example.com
+EMP0363,Isha Fernandes,FEMALE ,2001-01-01,25.0,Marketing,Junior,Pune,26/09/2023,,Active,null,3,65,7,6.0,isha.fernandes363@example.com
+EMP0371,Riya Shaikh,Male,03/11/1975,51.0,Engg,Junior,Delhi,22-Oct-2022,2026-05-20,Exited,603000,3,68,8,6.2,riya.shaikh371@example.com
+EMP0057,Vivaan Bose,Male,1979-02-24,47.0,Marketing,Senior,Delhi,05-Aug-2019,,Active,"₹1,615,000",null,35,6,8.2,vivaan.bose57@example.com
+EMP0460,Meera Iyer,-,1983-03-08,43.0,Sales,Manager,Hyderabad,2022-01-23,27-Feb-2024,Exited,2360000,4,27,5,6.2,meera.iyer460@example.com
+EMP0003,Priya Mehta,N/A,01-Mar-1987,null,Fin,Junior,Mumbai,28-Oct-2021,,Active,460000,4,25,4,null,priya.mehta3@example.com
+EMP0497,Zoya Nair,Female,1995-03-23,31.0,Finance,Mid,Mumbai,02-Jul-2024,,Active,1022000,3,65,3,6.5,zoya.nair497@example.com
+EMP0059,Vivaan Singh,Female,01-Nov-1969,57.0,Operations,Mid,Bengaluru,05/01/2023,,Active,"₹888,000",1,35,4,6.4,vivaan.singh59@example.com
+EMP0382,Arjun Bose,Male,14-Jul-1987,39.0,Engineering,Senior,Mumbai,2012-02-22,2014-06-23,Exited,1998000,4,38,4,5.5,arjun.bose382@example.com
+EMP0254,Aarav Khan,Female,1969-12-30,56.0,-,Senior,Delhi,13-Jul-2017,,Active,1415000,3,2,1,7.1,aarav.khan254@example.com
+EMP0273,  ANANYA SHARMA ,Female,25-May-1987,39.0,SALES,Junior,Delhi,05-Aug-2026,,Active,442000,4,null,5,8.3,ananya.sharma273@example.com
+EMP0451,Saanvi Gupta,,12/10/1969,57.0,Operations,Mid,BENGALURU,03-Oct-2019,,Active,700000,4,78,6,6.0,saanvi.gupta451@example.com
+EMP0470,Arjun Iyer, Male,1974-10-07,52.0,operations ,Mid,Delhi,29/05/2015,,Active,941000,4,22,9,8.3,arjun.iyer470@example.com
+EMP0243,Isha Singh,FEMALE ,19/02/1969,57.0,Human Resources,Mid,Bengaluru,04-Jul-2019,,Active,null,3,79,4,7.2,isha.singh243@example.com
+EMP0075,Diya Joshi,Male,05/10/1974,5,Mktg,Junior,Bombay,03/07/2024,,Active,446000,3,80,9,7.3,diya.joshi75@example.com
+EMP0450,Maria Sharma,Male,1975-01-08,51.0,Engineering,Junior,Bengaluru,05-Mar-2023,,Active,462000,5,44,9,N/A,maria.sharma450@example.com
+EMP0440,  DIYA MEHTA ,Male,1973-06-16,53.0,Engineering,Junior,Delhi,29/09/2014,,Active,483000,4,75,5,5.4,diya.mehta440@example.com
+EMP0490,Riya Bose,Male,1992-10-09,34.0,Fin,Senior,Mumbai,09-Mar-2024,,Active,1265000,4,54,6,8.4,riya.bose490@example.com
+EMP0081,Farhan Mehta,Female,28/09/1983,43.0,Marketing,Mid,Mumbai,03-Jul-2020,,Active,925000,3,77,3,5.2,farhan.mehta81@example.com
+EMP0262,Riya Sharma,Male,04-May-1987,39.0,Marketing,Senior,Pune,13-Apr-2026,,Active,1617000,3,27,4,9.7,riya.sharma262@@example.com
+EMP0027,Priya Reddy,Male,19-Apr-1993,33.0,Engg,Mid,mumbai,12/05/2015,21/03/2025,Exited,-,5,21,3,6.6,priya.reddy27@example.com
+EMP0205,Isha Joshi,Male,27/05/1987,39.0,Sales,Junior,Bengaluru,2023-12-23,,Active,508000,3,69,0,6.6,isha.joshi205@example.com
+EMP0294,Arjun Khan,Female,1991-11-22,35.0,Sales ,Junior,BENGALURU,03-Jan-2022,,Active,535000,4,27,4,null,arjun.khan294@example.com
+EMP0369,Diya Joshi,M,1975-02-19,51.0,Engineering,Mid,Hyderabad,2014-10-22,05-Dec-2023,Exited,996000,4,31,13,3.7,null
+EMP0482,Saanvi Iyer,Male,1987-06-27,39.0,Sales,Mid,Delhi,07-Aug-2023,,Active,999000,3,33,7,7.2,saanvi.iyer482@example.com
+EMP0353,Saanvi Joshi,Male,22/11/1980,46.0,Finance,Senior,Delhi,26/06/2023,,Active,1604000,2,0,7,6.7,saanvi.joshi353@example.com
+EMP0109,Ishaan Shaikh,Female,24/12/1984,41.0,Engg,Senior,Delhi,21-Mar-2019,,Active,1599000,3,51,14,6.9,ishaan.shaikh109@example.com
+EMP0015,Priya Fernandes, Male,1972-10-06,54.0,Operations,Mid,Delhi,04-Feb-2012,,Active,742000,4,68,8,5.5,priya.fernandes15@example.com
+EMP0148,Zoya Patel,Female,1991-11-02,35.0,Engineering,Junior,Delhi,2016-01-21,,Active,454000,3,44,11,6.4,zoya.patel148@example.com
+EMP0115,Joel Sharma,Female,02/11/1988,38.0,Finance,Mid,BENGALURU,2019-01-21,,Active,"₹782,000",4,14,7,6.2,joel.sharma115@example.com
+EMP0408,Riya Nair,Female,12-Nov-1998,28.0,Engineering,Junior,Mumbai,19-Feb-2022,,Active,457000,3,69,7,7.7,riya.nair408@example.com
+EMP0156,Isha Patel,Female,1978-09-10,N/A,engineering,Junior,Mumbai,01-May-2024,,Active,440000,4,39,5,4.0,isha.patel156@example.com
+EMP0060,Tara Joshi,Male,1973-03-14,53.0,Sales,Mid,Pune,2025-07-10,,Active,747000,3,53,5,4.7,tara.joshi60@example.com
+EMP0194,Diya Khan,Female,1997-07-21,29.0,Engineering,Junior,Pune,2026-08-31,,Active,591000,2,2,7,5.5,diya.khan194@example.com
+EMP0099,Kabir Reddy,Male,19/10/1993,33.0,Sales,Junior,Hyderabad,2016-03-29,,Active,500000,3,79,6,8.6,kabir.reddy99@example.com
+ emp0055,Tara Gupta,Female,1971-04-17,,Engineering,Senior,Hyderabad,24-Nov-2022,,Active,1540000,4,30,8,6.5,tara.gupta55@example.com
+EMP0491,Arjun Singh,Male,25-Jul-1978,48.0,Engineering,Junior,Delhi,2013-09-19,,Active,494000,N/A,32,7,7.6,arjun.singh491@example.com
+EMP0042,  ISHAAN IYER ,Male,1968-01-20,58.0,Finance,Senior,Hyderabad,26/02/2016,,Active,1720000,5,35,9,6.4,ishaan.iyer42@example.com
+EMP0390,  MEERA NAIR ,FEMALE ,1992-12-25,33.0,Operations,Junior,Mumbai,14-Dec-2021,10/03/2022,Exited,460000,4,47,10,3.8,meera.nair390@example.com
+EMP0228,Meera Shaikh,Female,1975-01-08,51.0,Sales,Mid,Pune,11/01/2012,,Active,860000,4,58,7,5.7,meera.shaikh228@example.com
+EMP0241,Ananya Reddy,Male,1978-08-24,48.0,Operations,Junior,Hyderabad,23/04/2025,11-Nov-2026,Exited,493000,3,50,11,5.0,ananya.reddy241@example.com
+EMP0080,Maria Nair,Female,28/02/1987,39.0,Sales,Manager,Hyderabad,13-Sep-2022,,Active,2060000,4,17,3,7.4,maria.nair80@example.com
+EMP0029,Priya Gupta,Female,22/05/1972,54.0,Sales,Mid,Pune,30/09/2013,2010-01-01,Exited,936000,-,78,4,6.4,priya.gupta29@example.com
+EMP0447,Ananya Bose,N/A,1991-05-29,35.0,Fin,Manager,Pune,2023-07-06,17-Dec-2024,Exited,1983000,4,30,8,7.0,ananya.bose447@example.com
+EMP0322,Priya Iyer,Male,1995-01-11,31.0,Engineering,Junior,Hyd,19-Dec-2025,15/07/2026,Exited,586000,4,76,5,6.8,N/A
+EMP0240,Aditya Khan,male,22/11/1997,29.0,Engineering,Mid,Hyderabad,26-Jan-2026,,Active,1009000,4,14,8,7.5,aditya.khan240@example.com
+EMP0269,Maria Bose,Female,20-Jul-1987,39.0,Operations,Junior,Delhi,2013-04-07,2025-03-31,Exited,455000,2,15,11,5.8,maria.bose269@example.com
+EMP0213,Neil Singh,Female,1998-01-19,N/A,Operations,Mid,Hyd,2026-01-07,,Active,818000,3,38,400,7.4,neil.singh213@example.com
+EMP0348,Aditya Singh,Male,22/07/1978,48.0,Ops,Junior,New Delhi,27-Mar-2020,2023-08-30,Exited,473000,5,51,5,6.1,aditya.singh348@example.com
+EMP0058,Neil Patel,,21-Jan-1968,58.0,Sales,Manager,BENGALURU,18/09/2016,,Active,2497000,5,43,6,8.9,neil.patel58@example.com
+EMP0169,Aditya Iyer,male,06-Sep-1978,48.0,Engineering,Junior,Bengaluru,24/01/2020,,Active,541000,2,1,6,8.3,aditya.iyer169@example.com
+EMP0063,  ROHAN FERNANDES ,Male,05/03/1993,33.0,-,Manager,Bengaluru,14-Sep-2016,,Active,2410000,4,49,4,6.0,rohan.fernandes63@example.com
+EMP0404,Neil Shaikh,male,1971-09-10,55.0,Operations,Junior,Hyderabad,13-Nov-2024,,Active,431000,3,57,5,7.5,
+EMP0112,Priya Gupta,Female,05-May-1983,43.0,Engineering,Junior,Bengaluru,11/10/2023,,Active,"₹478,000",,73,8,,priya.gupta112@example.com
+EMP0085,  JOEL IYER ,female,16/04/1981,45.0,Operations,Junior,Mumbai,14-Aug-2022,,Active,589000,1,25,7,6.5,joel.iyer85@example.com
+EMP0411,Zoya Reddy,Female,01-Jul-1970,56.0,Operations,Manager,Bombay,2020-08-30,,Active,"₹2,383,000",1,42,8,4.9,zoya.reddy411@example.com
+EMP0378,  KABIR REDDY ,Male,29-Sep-1991,35.0,Engineering,Mid,Mumbai,05-Jun-2025,,Active,"₹762,000",3,12,8,4.9,kabir.reddy378@example.com
+EMP0385,Rohan Gupta,Female,29-Dec-1996,29.0,Sales,Junior,New Delhi,2023-01-22,,Active,null,5,48,11,6.9,rohan.gupta385@example.com
+EMP0454,Maria Das,Female,26-Aug-1980,46.0,Human Resources,Junior,Delhi,25-Nov-2015,,Active,416000,3,35,6,7.8,maria.das454@example.com
+EMP0130,Vivaan Patel,Female,13/12/1987,38.0,Operations,Mid,Hyderabad,15-Mar-2019,15/09/2022,Exited,1041000,3,36,6,5.2,vivaan.patel130@example.com
+EMP0259,  TARA MEHTA ,Male,09-Sep-1986,40.0,Engg,Mid,Bengaluru,26/06/2025,,Active,936000,4,30,4,6.8,tara.mehta259@example.com
+EMP0097,Vivaan Nair,Female,14/12/1970,55.0,Engineering,Senior,Bengaluru,26/01/2023,2024-10-03,Exited,"₹1,861,000",3,15,5,5.8,vivaan.nair97@example.com
+EMP0442,Vivaan Reddy,Female,1979-12-11,46.0,Finance,Mid,mumbai,21/09/2025,,Active,879000,3,72,3,7.7,vivaan.reddy442@example.com
+EMP0178,Aditya Fernandes, Male,1998-12-11,27.0,Sales,Mid,Pune,2019-12-23,,Active,913000,3,N/A,9,4.8,aditya.fernandes178@example.com
+EMP0443,Ishaan Fernandes,Female,2000-08-23,26.0,Operations,Mid,Hyderabad,2023-05-02,23/04/2026,Exited,861000,5,31,4,6.7,ishaan.fernandes443@example.com
+EMP0500,Zoya Sharma,Female,1971-08-03,55.0,Engineering,Mid,Pune,2015-07-29,,Active,700000,4,20,4,,zoya.sharma500@example.com
+EMP0142,Meera Mehta,Female,25/02/1982,44.0,Mktg,Mid,Mumbai,21/06/2025,2026-04-04,Exited,985000,2,5,5,5.8,meera.mehta142@example.com
+EMP0483,Aditya Sharma,Female,28-Sep-1971,55.0,Engineering,Manager,Bengaluru,20-Sep-2016,,Active,2505000,5,23,3,7.1,aditya.sharma483@@example.com
+EMP0221,Diya Khan,Female,1976-06-10,50.0,Human Resources,Junior,Hyderabad,2018-03-29,,Active,99999999,5,29,8,8.7,diya.khan221@example.com
+EMP0388,Ananya Nair,F,16-Aug-1973,-,Sales,Mid,Mumbai,2013-08-21,,Active,986000,3,68,2,5.8,ananya.nair388@example.com
+EMP0495,  ANANYA JOSHI ,Male,01/02/1990,36.0,Ops,Senior,Mumbai,02/07/2023,,Active,1638000,3,13,4,7.1,ananya.joshi495@example.com
+EMP0359,Joel Joshi,Male,09-Jul-1985,41.0,Sales,Junior,Bombay,12-Aug-2017,,Active,488000,2,61,1,6.2,joel.joshi359@example.com
+EMP0337,Zoya Bose,Male,20/10/1988,38.0,HR,Mid,Delhi,13/12/2012,,Active,911000,4,29,5,,zoya.bose337@example.com
+EMP0268,Neil Nair,Male,21/01/1968,58.0,Finance,Mid,Pune,22-Jan-2017,,Active,"₹944,000",4,52,6,5.9,neil.nair268@example.com
+EMP0265,Maria Mehta,null,09/06/1975,51.0,Sales,Mid,Hyd,2024-07-23,,Active,763000,-,null,6,6.7,maria.mehta265@example.com
+EMP0082,Isha Mehta,Female,28/02/2000,26.0,HR,Mid,Delhi,25-May-2022,,Active,1193000,4,29,5,5.7,isha.mehta82@example.com
+EMP0485,Kabir Kulkarni,Male,1979-11-10,47.0,Engineering,Mid,mumbai,03/09/2017,,Active,"₹1,053,000",3,69,6,7.7,kabir.kulkarni485@example.com
+EMP0327,Saanvi Iyer,Female,1977-08-30,49.0,Human Resources,Mid,Pune,2024-11-22,,Active,1009000,3,12,5,5.9,saanvi.iyer327@example.com
+EMP0477,Neil Shaikh,Male,10-Dec-1982,43.0,Engineering,Mid,Delhi,26-Jul-2025,,Active,957000,3,6,5,4.7,neil.shaikh477@example.com
+EMP0219,  TARA REDDY ,Female,1999-10-14,27.0,Operations,Manager,Bangalore,03-Jun-2023,,Active,2415000,4,77,5,5.4,tara.reddy219@example.com
+EMP0453,Meera Das,F,1968-04-06,58.0,Engineering,Mid,Pune,2018-05-18,,Active,945000,3,22,6,10.0,meera.das453@example.com
+EMP0285,Vivaan Sharma,Female,02-Nov-1997,29.0,Sales,Mid,Pune,26/11/2023,,Active,935000,4,34,5,8.1,vivaan.sharma285@example.com
+EMP0306,Rohan Gupta,Female,05/10/1989,37.0,Engineering,Junior,New Delhi,15-Apr-2012,12-Apr-2017,Exited,"₹456,000",3,11,4,6.4,rohan.gupta306@example.com
+EMP0457,Arjun Fernandes,Female,1983-03-28,43.0,Finance,Mid,Mumbai,10-Dec-2014,,Active,855000,3,61,8,6.0,arjun.fernandes457@example.com
+EMP0054,  TARA PATEL ,Male,14-Jul-1969,57.0,Engineering,Mid,New Delhi,26-Apr-2013,,Active,899000,3,25,7,6.2,tara.patel54@example.com
+EMP0172,  MEERA NAIR ,Male,17-May-1992,34.0,Sales,Mid,Hyderabad,05/02/2025,,Active,695000,1,6,6,7.9,meera.nair172@example.com
+EMP0201,Priya Bose,Non-binary,09/09/1992,,engineering,Senior,Hyderabad,2020-12-27,,Active,1499000,3,6,1,3.4,priya.bose201@example.com
+EMP0295,Kabir Fernandes, Male,1990-02-03,36.0,Engineering,Mid,BENGALURU,09/12/2023,,Active,781000,3,5,11,5.4,kabir.fernandes295@example.com
+EMP0140,Isha Nair,FEMALE ,10/06/1988,38.0,Engineering,Junior,Hyd,18-Aug-2018,,Active,498000,2,23,3,9.0,isha.nair140@example.com
+EMP0405,Rohan Patel,Male,1972-03-16,54.0,Sales,Manager,mumbai,30-Jul-2020,,Active,"₹2,371,000",4,67,14,7.8,rohan.patel405@example.com
+EMP0297,Meera Nair,Female,27/10/2000,26.0,Sales,Senior,BENGALURU,2022-08-04,,Active,1932000,4,45,5,7.4,meera.nair297@example.com
+EMP0067,Kabir Mehta,non binary,15-Jan-1995,31.0,Marketing,Mid,Mumbai,23-Dec-2022,,Active,953000,5,7,4,5.2,kabir.mehta67@example.com
+EMP0437,Farhan Shaikh,Male,15/01/1971,55.0,Operations,Junior,Pune,2013-06-07,,Active,568000,2,58,7,7.8,farhan.shaikh437@example.com
+EMP0278,Arjun Singh,Female,05/06/1979,47.0,Sales ,Senior,Pune,2015-09-03,,Active,1494000,3,51,5,8.1,arjun.singh278@example.com
+EMP0307,Maria Patel,Female,01-Mar-1972,54.0,-,Junior,Hyderabad,2017-01-21,29-Aug-2022,Exited,492000,1,35,7,8.0,maria.patel307@example.com
+EMP0223,Kabir Patel,Female,1990-03-04,36.0,engineering,Mid,Hyd,19/03/2019,,Active,816000,3,41,2,6.9,kabir.patel223@example.com
+EMP0480,Priya Shaikh,Male,22/08/1993,33.0,Sales,Mid,Mumbai,01/05/2017,,Active,934000,4,N/A,8,6.1,priya.shaikh480@example.com
+EMP0100,Riya Kulkarni,Male,1981-05-31,45.0,Human Resources,Senior,New Delhi,05/02/2026,,Active,1555000,3,-,10,N/A,N/A
+EMP0296,Rohan Mehta,Male,12/11/1968,58.0,Marketing,Junior,Pune,21-Jun-2024,2010-01-01,Exited,506000,3,16,6,4.7,rohan.mehta296@example.com
+EMP0149,Aarav Shaikh,Female,04-Dec-1973,N/A,marketing,Mid,pune ,19-Jun-2023,,Active,992000,3,41,6,8.4,aarav.shaikh149@example.com
+EMP0016,  AARAV PATEL ,Female,17/02/1990,36.0,Finance,Senior,Bangalore,2016-01-08,,Active,1953000,2,71,6,6.2,aarav.patel16@example.com
+EMP0164,Diya Reddy,Male,03-Jun-1977,49.0,Engineering,Junior,Delhi,04/08/2015,,Active,490000,4,13,2,-,diya.reddy164@example.com
+EMP0302,Kabir Sharma,M,25/07/1979,47.0,Sales,Junior,Hyderabad,12/05/2024,,Active,476000,4,75,7,8.7,kabir.sharma302@example.com
+EMP0047,Aditya Khan,female,01-Nov-1971,55.0,Sales,Senior,Delhi,2020-10-23,,Active,1665000,3,6,2,9.3,aditya.khan47@example.com
+EMP0087,Saanvi Khan,male,1994-03-02,32.0,Human Resources,Mid,Mumbai,12-Jan-2020,,Active,989000,null,62,4,7.2,saanvi.khan87@example.com
+EMP0038,Aarav Gupta,Female,1995-12-05,30.0,Human Resources,Junior,Hyderabad,18-Jun-2017,2021-02-01,Exited,,4,57,6,7.2,aarav.gupta38example.com
+EMP0441,  ARJUN SHAIKH ,Male,29-Jan-1986,40.0,Marketing,Senior,Delhi,2017-04-24,,Active,1866000,3,24,6,-,arjun.shaikh441@example.com
+EMP0387,Aarav Gupta,Female,03-Mar-1971,55.0,Engineering,Mid,Delhi,2020-01-26,07-May-2020,Exited,1018000,4,59,2,8.7,aarav.gupta387@example.com
+EMP0419,  ARJUN FERNANDES ,Male,1981-08-09,45.0,Sales,Senior,Pune,2013-05-23,,Active,N/A,3,61,10,5.2,arjun.fernandes419@example.com
+EMP0207,Tara Mehta,Male,1991-01-20,35.0,Engg,Mid,Delhi,2013-08-21,2010-01-01,Exited,"₹896,000",3,0,7,7.0,tara.mehta207@example.com
+EMP0409,  ISHAAN BOSE ,Male,05/09/1974,52.0,Engineering,Senior,Hyderabad,16-Jan-2012,,Active,1667000,10,79,400,6.0,ishaan.bose409@example.com
+EMP0365,Priya Bose,Female,1976-05-29,50.0,Sales,Junior,Bengaluru,2021-10-02,,Active,435000,3,22,4,9.9,priya.bose365@example.com
+EMP0173,Aarav Shaikh,Female,29-Jul-1999,27.0,Operations,Senior,Hyderabad,05/07/2021,,Active,1443000,2,41,3,5.8,aarav.shaikh173@example.com
+EMP0074,  ADITYA GUPTA ,female,22/08/1970,56.0,Sales,Junior,Pune,2013-12-22,,Active,637000,3,4,5,4.1,aditya.gupta74@example.com
+EMP0293,Aarav Mehta,F,26-Jan-1975,51.0,Sales,Senior,Delhi,06/06/2016,,Active,1728000,3,16,4,5.0,aarav.mehta293@example.com
+EMP0105,Tara Nair,FEMALE ,22/08/1993,33.0,Human Resources,Junior,Hyderabad,2017-08-08,,Active,465000,4,69,6,7.7,tara.nair105@example.com
+EMP0250,Rohan Das,Male,1973-03-11,53.0,Engineering,Junior,Delhi,27-Sep-2014,,Active,420000,5,2,12,5.7,rohan.das250@example.com
+EMP0422,Vivaan Mehta,Male,30-May-1978,48.0,Human Resources,Senior,Delhi,2026-01-09,2026-06-25,Exited,1747000,1,43,4,9.3,vivaan.mehta422@example.com
+EMP0017,Vivaan Reddy,Female,1973-03-19,53.0,Engineering,Junior,BENGALURU,04-Dec-2019,2020-03-25,Exited,561000,-,47,5,10.0,vivaan.reddy17@example.com
+EMP0364,Tara Sharma,Non-binary,25-Jan-1984,42.0,Mktg,Mid,Bengaluru,2023-07-25,06/11/2026,Exited,970000,2,68,4,7.5,tara.sharma364@example.com
+EMP0092,Farhan Bose,female,1993-07-10,33.0,Sales ,Junior,Delhi,01-Oct-2016,2010-01-01,Exited,399000,null,29,11,3.6,farhan.bose92@example.com
+EMP0089,Kabir Fernandes,Male,1990-01-02,36.0,HR,Senior,Bengaluru,02-Apr-2025,,Active,1943000,4,63,9,8.5,kabir.fernandes89@example.com
+EMP0498,Farhan Fernandes,Male,15/06/1996,30.0,Engineering,Manager,Bombay,18/07/2024,,Active,2213000,3,-,5,6.4,farhan.fernandes498@example.com
+EMP0141,Tara Das,Non-binary,01-Sep-1993,33.0,Engineering,Junior,Mumbai,27/05/2021,,Active,458000,2,31,10,5.3,tara.das141@example.com
+EMP0195,Tara Khan,Male,07/01/2001,25.0,Marketing,Junior,Pune,14-Jan-2024,,Active,511000,4,68,4,5.8,tara.khan195@example.com
+EMP0206,  MARIA FERNANDES ,Male,20/03/1993,null,Engineering,Mid,Bengaluru,25-May-2020,,Active,986000,5,77,9,6.9,maria.fernandes206@example.com
+EMP0103,Ananya Fernandes,Male,12-Aug-1980,46.0,Sales ,Mid,Mumbai,30/11/2022,,Active,1011000,4,51,8,4.8,ananya.fernandes103@example.com
+EMP0239,Priya Khan,Female,20-Sep-1995,31.0,Human Resources,Mid,Hyderabad,10-Oct-2025,,Active,984000,1,33,6,8.6,priya.khan239@example.com
+EMP0421,Zoya Shaikh,Female,02-Dec-1987,38.0,Human Resources,Manager,Pune,07/10/2016,,Active,1945000,,28,5,5.8,zoya.shaikh421@example.com
+EMP0175,Riya Joshi,F,23-Apr-1993,33.0,Marketing,Junior,BENGALURU,16/04/2017,27-Jul-2026,Exited,461000,4,11,6,8.4,riya.joshi175@example.com
+EMP0171,Aditya Gupta,Female,1995-12-01,31.0,Finance,Junior,Hyderabad,19/04/2019,,Active,496000,3,80,6,4.9,aditya.gupta171@example.com
+EMP0379,Farhan Mehta,Male,09-Apr-1999,27.0,Engineering,Mid,Bombay,16-Sep-2021,,Active,1007000,3,45,8,7.2,farhan.mehta379@example.com
+EMP0158,Vivaan Bose,Female,02-Nov-1984,42.0,Sales,Manager,Delhi,31-Oct-2024,14/07/2026,Exited,2591000,4,54,7,10.0,vivaan.bose158@example.com
+EMP0334,Rohan Singh,Female,01/07/1996,30.0,Marketing,Junior,Delhi,2025-06-15,,Active,491000,2,34,8,10.0,rohan.singh334@example.com
+EMP0071,Aarav Kulkarni,,26-Sep-1991,213,SALES,Mid,Hyderabad,15-Jul-2026,2026-11-30,Exited,"₹900,000",5,77,6,10.0,aarav.kulkarni71@example.com
+EMP0134,Zoya Singh,Male,05-Jan-1990,36.0,Engineering,Mid,Mumbai,2012-04-19,,Active,787000,4,57,6,5.9,zoya.singh134 at example.com
+EMP0056,Meera Fernandes,F,29/05/1971,55.0,Sales,Junior,Mumbai,10/08/2014,2025-01-18,Exited,559000,4,19,5,5.5,meera.fernandes56@example.com
+EMP0320,Diya Nair,M,28-Oct-1993,33.0,finance,Manager,New Delhi,2016-08-31,17-Aug-2020,Exited,1844000,3,19,3,9.2,diya.nair320@example.com
+EMP0104,Aditya Patel,Female,30/11/1980,,Engineering,Junior,Bengaluru,17/01/2013,,Active,468000,4,67,8,5.6,aditya.patel104@example.com
+EMP0395,Neil Iyer,Male,1993-07-11,33.0,Finance,Mid,Delhi,09/08/2022,,Active,1026000,5,11,5,6.7,neil.iyer395@example.com
+EMP0019,  JOEL SHAIKH ,Female,1997-02-10,29.0,Engineering,Mid,Pune,2024-10-27,,Active,null,3,48,8,null,joel.shaikh19@example.com
+EMP0151,  DIYA JOSHI ,Male,1980-10-21,46.0,Operations,Manager,Pune,2012-03-25,,Active,1907000,4,44,4,9.6,diya.joshi151@example.com
+EMP0355,Aarav Kulkarni,Female,01-Nov-2001,25.0,Engineering,Mid,Pune,2024-08-15,,Active,906000,3,12,3,,aarav.kulkarni355@example.com
+EMP0368,Ananya Joshi,Female,04/11/1969,,Operations,Mid,Bangalore,27/07/2022,,Active,848000,1,65,3,4.6,ananya.joshi368@example.com
+EMP0264,  ANANYA SHAIKH ,Female,07/01/1998,28.0,Operations,Mid,Hyderabad,19-Nov-2023,,Active,951000,2,22,6,8.7,ananya.shaikh264@example.com
+EMP0303,Neil Sharma,Female,1985-11-19,null,operations ,Junior,Bengaluru,24-Aug-2020,,Active,500000,3,76,7,8.3,neil.sharma303@example.com
+ emp0033,Neil Mehta,Male,23/07/1973,53.0,Operations,Junior,Delhi,16/02/2018,,Active,580000,2,40,5,5.4,neil.mehta33@example.com
+EMP0035,Kabir Bose,Male,01/09/1996,N/A,Operations,Mid,Hyderabad,2022-06-14,,Active,819000,4,31,6,8.2,kabir.bose35@example.com
+EMP0182,Ananya Iyer,Male,20-Jul-1977,49.0,Human Resources,Manager,Mumbai,05/06/2016,,Active,2366000,2,36,5,8.9,ananya.iyer182@example.com
+EMP0185,Aarav Kulkarni,Male,1969-12-06,56.0,Engineering,Manager,Pune,2018-10-31,,Active,2679000,3,5,2,5.1,aarav.kulkarni185@example.com
+EMP0208,Ishaan Gupta,Non-binary,25-Aug-1975,51.0,Engineering,Junior,BENGALURU,2021-08-01,,Active,"₹386,000",4,52,9,6.1,ishaan.gupta208@example.com
+EMP0095,Meera Nair,M,22/06/2001,25.0,Fin,Mid,Bengaluru,2024-04-15,,Active,743000,3,30,1,3.5,meera.nair95@example.com
+EMP0393,Meera Mehta,Male,07/03/1972,54.0,Operations,Senior,Bengaluru,23/05/2020,,Active,-50000,3,72,4,8.4,meera.mehta393@example.com
+EMP0347,Tara Singh,Male,1977-02-03,49.0,Engineering,Mid,Hyderabad,05-Dec-2024,,Active,1020000,2,10,8,6.7,tara.singh347@example.com
+EMP0123,Diya Iyer,Female,1980-08-26,46.0,Finance,Mid,BENGALURU,12-Nov-2015,,Active,751000,4,37,4,5.0,diya.iyer123@example.com
+EMP0354,Aditya Kulkarni,F,13/10/1994,32.0,Sales,Senior,Delhi,07/06/2017,21/11/2022,Exited,1928000,2,22,7,6.3,aditya.kulkarni354@example.com
+EMP0079,Diya Bose,Female,31-Oct-1997,29.0,Finance,Junior,Bengaluru,02/07/2025,,Active,372000,3,-,7,7.9,diya.bose79@example.com
+EMP0062,Farhan Patel,Female,16/06/1972,N/A,Sales,Mid,Delhi,13/08/2021,,Active,846000,4,16,4,7.7,farhan.patel62@example.com
+EMP0496,Rohan Patel,Non-binary,29/06/2001,25.0,Engineering,Senior,Mumbai,05/06/2026,27/11/2026,Exited,1499000,7,24,11,5.0,rohan.patel496@example.com
+EMP0126,Kabir Nair,Male,08-May-1988,38.0,marketing,Senior,Delhi,14-Jul-2026,,Active,"₹1,690,000",4,25,10,5.7,kabir.nair126@example.com
+EMP0455,Meera Kulkarni,Male,10/07/1975,51.0,Human resources,Manager,Mumbai,17/07/2023,,Active,2224000,4,23,6,2.9,meera.kulkarni455@example.com
+EMP0331,  ANANYA BOSE ,Female,1988-08-18,38.0,Sales,Senior,Hyderabad,23/01/2021,2025-08-07,Exited,1505000,2,14,4,5.0,ananya.bose331@example.com
+EMP0008,Diya Fernandes,Male,1978-06-24,48.0,Engineering,Mid,Hyderabad,2021-03-15,,Active,924000,3,33,4,5.4,diya.fernandes8@example.com
+EMP0466,Neil Singh,Male,1978-01-19,48.0,Sales,Mid,Mumbai,2023-06-26,16-Nov-2023,Exited,967000,3,17,6,7.3,neil.singh466@example.com
+EMP0467,Aarav Gupta,Male,13-Mar-1983,43.0,Operations,Junior,Mumbai,07/04/2025,,Active,null,4,4,4,6.7,aarav.gupta467@example.com
+EMP0439,Aarav Shaikh,Female,11-Jul-1994,32.0,Sales,Mid,Mumbai,22/04/2019,,Active,879000,3,3,9,6.7,aarav.shaikh439@example.com
+EMP0025,Joel Joshi,Female,26/01/1971,55.0,Finance,Senior,mumbai,31/08/2024,,Active,1758000,5,23,1,8.0,joel.joshi25@example.com
+EMP0343,Isha Patel,Male,10/03/1998,null,Operations,Manager,New Delhi,27/09/2025,2026-02-15,Exited,2330000,3,null,5,10.0,isha.patel343@example.com
+EMP0372,Meera Fernandes,Female,20-Oct-2001,25.0,Engineering,Senior,Delhi,21-Apr-2026,,Active,1764000,4,null,10,9.0,meera.fernandes372@example.com
+ emp0352,Maria Mehta,Male,1984-05-16,42.0,Marketing,Junior,Mumbai,02/02/2022,,Active,568000,4,30,6,,maria.mehta352@example.com
+EMP0127,Aditya Sharma, Male,04/02/1993,33.0,Engineering,Senior,Hyderabad,22-Feb-2024,,Active,"₹1,675,000",2,22,7,7.6,aditya.sharma127@example.com
+EMP0481,Farhan Khan,Female,29-Sep-1968,58.0,Sales,Manager,Pune,07/06/2024,,Active,2517000,3,68,6,-,farhan.khan481@example.com
+EMP0301,Priya Joshi,Male,13-Aug-1971,55.0,Engineering,Junior,Hyderabad,01-May-2018,,Active,"₹401,000",5,35,6,7.3,priya.joshi301@example.com
+EMP0179,Zoya Mehta,Female,1974-09-18,52.0,Marketing,Mid,Delhi,2014-03-23,,Active,1076000,4,35,6,8.7,zoya.mehta179@example.com
+EMP0462,Rohan Bose,F,21-Dec-1984,41.0,Marketing,Senior,Hyderabad,2022-12-28,24-Nov-2024,Exited,1545000,2,56,3,7.2,rohan.bose462@example.com
+EMP0407,  ARJUN NAIR ,FEMALE ,16/01/1992,34.0,Finance,Mid,Bengaluru,2019-12-16,,Active,774000,4,79,8,4.2,arjun.nair407@example.com
+EMP0224,Ishaan Joshi,Male,07-Oct-1999,27.0,Engineering,Senior,Hyderabad,18/04/2026,19/09/2026,Exited,1654000,3,34,6,9.1,ishaan.joshi224@example.com
+EMP0478,  AARAV JOSHI ,female,24/10/1987,39.0,Marketing,Junior,Pune,30/05/2026,,Active,520000,3,42,7,5.6,aarav.joshi478@example.com
+EMP0094,Kabir Iyer,Male,14/05/1989,37.0,Human Resources,Junior,Hyderabad,2025-12-04,,Active,546000,4,15,6,5.1,kabir.iyer94@example.com
+EMP0070,Meera Nair,FEMALE ,03-Nov-1974,150,Sales,Senior,Bengaluru,2019-05-25,,Active,1496000,4,17,2,8.3,meera.nair70@example.com
+EMP0037,Riya Shaikh,Male,16/03/1990,36.0,Finance,Manager,Delhi,2013-07-28,,Active,"₹2,278,000",2,24,9,7.6,riya.shaikh37@example.com
+EMP0161,Isha Iyer,Female,1975-01-01,51.0,finance,Junior,Bengaluru,23/04/2023,08/03/2025,Exited,438000,4,67,9,N/A,isha.iyer161@example.com
+EMP0012,Kabir Bose,male,1983-12-10,42.0,Sales,Mid,Delhi,19-Aug-2016,,Active,1066000,3,7,5,9.0,kabir.bose12@example.com
+EMP0145,Ishaan Nair,male,14/07/1998,28.0,Sales ,Senior,Hyd,2025-06-09,,Active,1153000,4,36,3,8.5,ishaan.nair145@example.com
+EMP0376,Ishaan Iyer,Male,1974-08-11,52.0,Engineering,Senior,Delhi,28-Apr-2021,,Active,1646000,4,42,7,6.0,ishaan.iyer376@example.com
+EMP0128,Riya Mehta,Female,17-Nov-1983,43.0,Sales,Mid,Hyderabad,2015-10-11,,Active,946000,4,45,7,7.3,riya.mehta128@example.com
+EMP0304,  JOEL SHARMA ,Female,04-Apr-1998,28.0,Marketing,Junior,Delhi,13/08/2019,,Active,"₹477,000",3,N/A,1,8.0,joel.sharma304@example.com
+EMP0010,Diya Sharma,Male,04-Jun-1998,28.0,Engg,Junior,Pune,11/08/2021,2024-08-15,Exited,,4,53,3,N/A,
+EMP0398,  NEIL KHAN ,M,03/12/1980,45.0,marketing,Mid,Mumbai,2020-07-05,2024-07-10,Exited,836000,4,36,8,5.8,neil.khan398@example.com
+EMP0177,Ananya Nair,Male,25/11/1979,47.0,Sales,Mid,BENGALURU,21-Nov-2022,,Active,920000,4,11,5,8.9,ananya.nair177@example.com
+EMP0232,Zoya Khan, Male,1979-05-11,47.0,Engineering,Mid,mumbai,25-Jan-2026,,Active,782000,5,48,3,5.3,zoya.khan232@example.com
+EMP0211,  ROHAN REDDY ,Female,08/07/1997,29.0,Engineering,Senior,New Delhi,19-Jan-2021,,Active,1602000,3,35,1,4.4,rohan.reddy211@example.com
+EMP0129,Arjun Reddy,Male,20/08/1973,53.0,Engineering,Junior,Bengaluru,20/08/2025,2026-03-12,Exited,443000,-,0,6,7.3,arjun.reddy129@example.com
+EMP0144,Vivaan Sharma,,15/11/1996,30.0,-,Mid,Mumbai,01/01/2023,,Active,825000,4,51,7,9.2,vivaan.sharma144@example.com
+EMP0242,Farhan Joshi,Male,1973-03-06,,Fin,Mid,Bengaluru,26/10/2023,,Active,898000,3,11,6,6.0,farhan.joshi242@example.com
+EMP0008,Diya Fernandes,Male,1978-06-24,48.0,Engineering,Mid,Hyderabad,2021-03-15,,Active,924000,3,33,4,5.4,diya.fernandes8@example.com
+EMP0299,Joel Fernandes,N/A,23-Jan-1982,44.0,Operations,Junior,Mumbai,2020-07-11,,Active,"₹508,000",3,null,10,N/A,joel.fernandes299@example.com
+EMP0311,Meera Iyer,Female,1994-08-25,32.0,Sales,Mid,Pune,01/02/2025,,Active,"₹1,141,000",4,76,5,4.2,meera.iyer311@example.com
+EMP0255,Farhan Singh,Male,1985-05-10,41.0,Engineering,Senior,Bengaluru,16/02/2025,01/07/2025,Exited,N/A,4,59,6,7.5,farhan.singh255@example.com
+EMP0427,Neil Das,Female,18-Apr-1990,36.0,Engineering,Mid,Hyderabad,26-Dec-2018,,Active,885000,5,14,5,4.6,neil.das427@example.com
+EMP0458,Farhan Gupta,Male,02-May-1973,53.0,Sales,Mid,Mumbai,2022-10-14,,Active,1027000,4,21,7,6.6,farhan.gupta458@example.com
+EMP0009,  MARIA REDDY ,Male,16-Oct-1988,38.0,Finance,Junior,Delhi,01/09/2020,02-Oct-2021,Exited,550000,-,54,7,8.4,maria.reddy9@example.com
+EMP0157,Arjun Reddy,Male,16-Feb-1972,54.0,Sales,Mid,Hyderabad,04/12/2018,,Active,1066000,2,64,7,6.7,arjun.reddy157@example.com
+EMP0028,Diya Fernandes,Non-binary,07-Aug-1980,46.0,Sales,Junior,Bengaluru,06/05/2013,,Active,489000,N/A,63,7,6.6,diya.fernandes28@example.com
+EMP0267,Aditya Patel,Female,21/03/1982,44.0,Engineering,Mid,Pune,12/09/2024,25/01/2025,Exited,988000,3,11,5,7.4,aditya.patel267@example.com
+EMP0315,  ROHAN SINGH ,Female,14/09/1998,28.0,Operations,Manager,Bengaluru,2024-01-28,,Active,2331000,2,68,9,8.4,rohan.singh315@example.com
+EMP0065,Saanvi Khan,Female,05/09/1983,43.0,Operations,Junior,Pune,2020-08-05,,Active,461000,1,69,6,4.4,saanvi.khan65@example.com
+EMP0256,Kabir Fernandes,Male,10/07/1985,41.0,engineering,Manager,Hyderabad,2016-08-08,,Active,"₹2,484,000",5,43,5,7.3,kabir.fernandes256@example.com
+ emp0418,Maria Shaikh,Female,18-Mar-1995,31.0,SALES,Junior,Bengaluru,03-Jan-2021,,Active,498000,3,53,5,7.5,maria.shaikh418@example.com
+EMP0154,Neil Kulkarni, Male,1999-01-10,27.0,Engineering,Senior,Bengaluru,07/01/2026,,Active,1419000,3,75,4,9.0,neil.kulkarni154@example.com
+EMP0049,Meera Reddy,Male,11-Jun-1987,39.0,Human Resources,Junior,Mumbai,28-Feb-2025,,Active,455000,3,22,4,8.4,meera.reddy49@example.com
+EMP0209,Meera Bose,Male,06/04/1974,52.0,Ops,Manager,Delhi,16/09/2016,,Active,2476000,4,80,7,6.5,meera.bose209@example.com
+EMP0288,Neil Kulkarni,FEMALE ,1981-05-15,45.0,Engineering,Manager,Pune,25-Sep-2016,,Active,2606000,3,4,10,7.7,neil.kulkarni288@example.com
+EMP0002,Rohan Joshi,Male,1991-10-13,35.0,Finance,Senior,Hyderabad,15/09/2017,,Active,1702000,2,15,7,-,rohan.joshi2@example.com
+EMP0270,Zoya Mehta,non binary,1969-03-03,57.0,Sales,Senior,pune ,2014-12-22,,Active,1414000,3,14,8,5.7,zoya.mehta270@example.com
+EMP0266,Maria Patel,Female,09/10/1975,51.0,Finance,Junior,New Delhi,28-May-2016,,Active,574000,3,19,11,6.7,maria.patel266@example.com
+ emp0316,Aditya Patel,Female,27/01/1990,36.0,Operations,Mid,Pune,2016-05-13,,Active,985000,4,73,4,N/A,aditya.patel316@example.com
+EMP0356,Isha Joshi,Female,14/05/1987,39.0,Engineering,Senior,Delhi,06-Aug-2013,,Active,1553000,3,77,5,7.1,isha.joshi356@example.com
+EMP0096,Zoya Sharma,female,1998-06-21,28.0,Sales,Junior,Pune,16/03/2023,,Active,359000,3,60,8,7.2,zoya.sharma96@example.com
+EMP0493,Isha Kulkarni,M,2001-02-24,25.0,Operations,Manager,Hyderabad,2025-11-17,,Active,2765000,3,55,7,7.6,isha.kulkarni493@example.com
+EMP0043,Aditya Sharma,Female,04-Feb-1993,33.0,Sales,Manager,Pune,23-May-2015,19/02/2016,Exited,"₹2,342,000",3,3,3,5.4,aditya.sharma43@example.com
+EMP0338,Priya Khan,Female,15/10/1993,33.0,Sales,Senior,Mumbai,08/02/2017,,Active,1276000,2,55,11,7.5,priya.khan338@example.com
+EMP0117,  JOEL KULKARNI ,F,1979-07-14,47.0,Sales,Junior,Bengaluru,2018-02-02,,Active,461000,3,25,6,6.4,joel.kulkarni117@example.com
+EMP0046,Farhan Sharma,Male,23/12/1991,34.0,marketing,Junior,Hyderabad,20-Jun-2021,,Active,506000,4,68,9,null,farhan.sharma46@example.com
+EMP0162,Isha Gupta,Female,18/11/1969,57.0,finance,Mid,Pune,2024-05-03,,Active,"₹976,000",4,71,5,5.2,isha.gupta162@example.com
+EMP0410,Saanvi Bose,Male,1972-05-05,54.0,operations ,Junior,New Delhi,2023-03-13,,Active,564000,3,72,9,7.3,saanvi.bose410@example.com
+EMP0118,Farhan Iyer,F,05/05/1991,35.0,Sales,Junior,Bengaluru,11/02/2020,2022-03-06,Exited,482000,1,42,4,9.2,farhan.iyer118@example.com
+EMP0289,Kabir Gupta,Male,11-May-1975,51.0,N/A,Junior,Bengaluru,19-Mar-2015,,Active,521000,null,9,7,4.8,kabir.gupta289@example.com
+EMP0078,Tara Bose,Male,28-Aug-1987,39.0,Engineering,Junior,Mumbai,16-Jan-2021,,Active,572000,4,19,2,4.8,tara.bose78@example.com
+EMP0417,Meera Reddy,Male,16/02/1970,56.0,Sales,Mid,BENGALURU,2019-10-17,,Active,682000,4,55,3,7.9,meera.reddy417@example.com
+EMP0064,Riya Bose,Male,22/04/1980,46.0,Sales,Mid,Delhi,06/07/2018,,Active,"₹975,000",4,44,11,7.0,riya.bose64@example.com
+EMP0339,Vivaan Khan,Male,1975-08-02,51.0,engineering,Junior,Hyderabad,2022-02-17,,Active,605000,,14,10,6.3,vivaan.khan339@example.com
+EMP0418,Maria Shaikh,Female,18-Mar-1995,31.0,SALES,Junior,Bengaluru,03-Jan-2021,,Active,498000,3,53,5,7.5,maria.shaikh418@example.com
+EMP0414,Ananya Bose,Male,01/06/1968,58.0,Finance,Junior,Mumbai,2014-02-08,,Active,478000,3,1,6,5.2,ananya.bose414@example.com
+EMP0231,Riya Sharma, Male,11/05/1970,56.0,Sales,Mid,Hyderabad,2015-11-13,,Active,812000,3,7,5,6.8,riya.sharma231@example.com
+EMP0298,Joel Khan,Male,25/02/1975,150,Sales,Junior,pune ,2025-07-10,,Active,"₹498,000",-,22,6,3.6,joel.khan298@example.com
+EMP0187,Aarav Shaikh,Female,1992-09-05,34.0,Engineering,Senior,Bombay,21-Jul-2015,,Active,1442000,4,17,5,7.4,aarav.shaikh187@example.com
+EMP0361,Rohan Iyer,Male,09-Feb-1983,43.0,Marketing,Junior,Hyderabad,19/01/2023,2023-10-17,Exited,,3,52,7,7.9,rohan.iyer361@example.com
+EMP0200,Saanvi Singh,F,14-May-1990,36.0,Engineering,Junior,BENGALURU,2019-12-03,30/07/2023,Exited,479000,2,50,7,6.9,saanvi.singh200@example.com
+EMP0366,Meera Mehta,Female,22/09/1982,44.0,SALES,Manager,Bengaluru,26-Jan-2026,,Active,null,3,66,4,6.0,meera.mehta366@example.com
+EMP0122,Riya Kulkarni,Female,1972-05-17,54.0,Marketing,Mid,Delhi,2016-02-06,,Active,847000,3,79,2,6.1,riya.kulkarni122@example.com
+EMP0499,Zoya Kulkarni,Female,26-May-1994,32.0,Marketing,Junior,Bengaluru,30/04/2025,,Active,416000,5,41,7,7.5,zoya.kulkarni499@example.com
+EMP0461,Riya Patel, Male,21/03/1985,213,Operations,Junior,Pune,2018-08-27,,Active,467000,3,3,6,6.8,riya.patel461@example.com
+EMP0308,Neil Patel,Female,20-Aug-1989,37.0,Engineering,Mid,pune ,14-Apr-2020,28-Sep-2026,Exited,746000,4,3,4,6.9,neil.patel308@example.com
+EMP0492,Arjun Das,Male,1978-07-30,48.0,Human Resources,Manager,Mumbai,19/07/2020,,Active,2892000,4,35,7,4.2,arjun.das492@example.com
+EMP0159,Isha Patel,Female,23/05/1976,50.0,marketing,Junior,mumbai,19-Feb-2024,,Active,465000,null,34,7,6.2,isha.patel159@example.com
+EMP0086,Ishaan Bose,Male,24-Feb-1970,56.0,Human Resources,Junior,Bengaluru,2014-03-07,,Active,531000,4,69,6,6.8,ishaan.bose86@example.com
+EMP0226,Zoya Joshi,M,25/05/1970,56.0,Finance,Mid,Hyderabad,02/12/2020,,Active,707000,3,57,5,7.5,zoya.joshi226@example.com
+EMP0263,Priya Iyer,Non-binary,1988-02-26,38.0,Engineering,Junior,Mumbai,05/06/2014,,Active,489000,4,73,4,,priya.iyer263@example.com
+EMP0332,Ishaan Das,Male,1989-05-27,37.0,Engineering,Senior,Hyderabad,02/07/2023,,Active,"₹1,481,000",3,47,6,5.6,ishaan.das332@example.com
+EMP0428,Joel Singh,Female,26-Nov-1972,54.0,Operations,Mid,Delhi,2021-03-16,,Active,918000,3,60,6,-,joel.singh428@example.com
+EMP0077,Neil Khan,Male,24-May-1970,56.0,Sales,Junior,Mumbai,21/07/2017,2020-07-12,Exited,"₹548,000",,61,7,7.4,neil.khan77@example.com
+EMP0415,  RIYA DAS ,Male,1971-12-04,54.0,Engineering,Manager,Delhi,19-Feb-2023,,Active,2411000,4,13,7,6.3,riya.das415@example.com
+ emp0053,Riya Das,Female,18-May-1981,45.0,Ops,Junior,Mumbai,15-Nov-2016,,Active,441000,2,,5,6.7,riya.das53@example.com
+EMP0088,Riya Sharma,Male,02/04/1985,41.0,Sales ,Mid,New Delhi,23/01/2016,,Active,939000,3,-,6,7.6,riya.sharma88@example.com
+ emp0458,Farhan Gupta,Male,02-May-1973,53.0,Sales,Mid,Mumbai,2022-10-14,,Active,1027000,4,21,7,6.6,farhan.gupta458@example.com
+EMP0183,Vivaan Iyer,Male,06/05/1977,49.0,Sales,Junior,Hyd,2019-12-12,11/05/2024,Exited,472000,2,56,6,7.5,vivaan.iyer183@example.com
+EMP0106,Rohan Joshi,Male,07/04/1973,53.0,Human Resources,Mid,Hyderabad,22/02/2021,22/02/2023,Exited,786000,3,4,4,6.3,rohan.joshi106@example.com
+EMP0426,Isha Mehta,Female,24-Jan-1996,30.0,Sales,Mid,Mumbai,2019-01-29,,Active,895000,5,55,5,6.5,isha.mehta426 at example.com
+EMP0050,Farhan Bose,Female,14/01/1989,37.0,Human resources,Junior,Bengaluru,2020-12-16,,Active,566000,4,58,4,7.2,farhan.bose50@example.com
+EMP0406,  ARJUN JOSHI ,Female,02-Jul-1993,33.0,engineering,Senior,Bengaluru,21/08/2021,,Active,1588000,5,8,9,6.7,arjun.joshi406@example.com
+EMP0006,Tara Fernandes,female,05-May-1992,-1,Human Resources,Mid,BENGALURU,2015-06-29,,Active,889000,3,36,3,null,tara.fernandes6@example.com
+EMP0018,Kabir Nair,male,2000-03-18,26.0,Engineering,Mid,Pune,2023-06-26,2023-09-02,Exited,1029000,2,N/A,9,7.0,N/A
+EMP0235,Kabir Fernandes,Male,1971-03-26,55.0,Sales,Mid,pune ,2022-07-15,,Active,1046000,3,N/A,3,5.8,kabir.fernandes235@example.com
+EMP0430,Diya Shaikh,Female,1999-08-01,27.0,Engineering,Senior,Pune,2023-11-20,,Active,-,3,N/A,8,7.3,diya.shaikh430@example.com
+EMP0373,Meera Das,Female,1999-03-26,27.0,Sales,Mid,Delhi,31/07/2023,27/09/2026,Exited,1011000,3,9,5,6.4,meera.das373@example.com
+EMP0424,Rohan Fernandes,Non-binary,26-Jul-1971,55.0,Sales,Junior,pune ,23-Jun-2015,,Active,618000,3,52,10,3.6,rohan.fernandes424@example.com
+EMP0107,Ananya Gupta,Male,1986-07-12,40.0,operations ,Senior,BENGALURU,04/02/2026,,Active,1341000,3,52,8,7.3,ananya.gupta107@example.com
+EMP0135,Tara Patel,Male,24/09/1992,,Finance,Junior,Mumbai,12/05/2025,,Active,541000,3,70,7,6.5,tara.patel135@example.com
+EMP0431,Zoya Joshi,F,21-Oct-1997,29.0,Sales,Junior,Pune,17-Aug-2021,,Active,491000,2,6,6,6.5,zoya.joshi431@example.com
+EMP0227,Aditya Gupta,Female,30-Sep-1982,44.0,Human Resources,Mid,Mumbai,2013-03-12,,Active,null,3,27,6,9.5,aditya.gupta227@example.com
+EMP0215,Rohan Bose,Male,1982-02-27,44.0,Operations,Senior,Mumbai,09-Nov-2019,,Active,1707000,3,20,4,5.3,rohan.bose215@example.com
+EMP0191,Rohan Fernandes,Male,07/04/1969,57.0,Engineering,Senior,mumbai,2013-04-15,,Active,1337000,4,24,6,8.4,rohan.fernandes191@example.com
+EMP0472,Tara Gupta,Female,05/12/1999,26.0,Sales ,Mid,Bengaluru,29-May-2021,,Active,964000,5,68,12,5.0,tara.gupta472@example.com
+EMP0321,Farhan Mehta,Female,1993-05-18,33.0,Human Resources,Junior,Delhi,22-Feb-2026,,Active,518000,2,51,3,8.5,farhan.mehta321@example.com
+EMP0283,  KABIR IYER ,Female,1985-07-27,41.0,Engineering,Mid,Bengaluru,07/09/2024,,Active,1017000,3,80,7,7.6,kabir.iyer283@example.com
+EMP0030,Ananya Mehta,Male,05-Feb-1984,42.0,Human Resources,Junior,Bengaluru,2013-05-25,,Active,511000,3,19,11,5.5,ananya.mehta30@example.com
+EMP0170,Ananya Nair,male,05-Feb-1987,39.0,Engineering,Mid,Bangalore,28/02/2018,,Active,908000,4,80,6,null,ananya.nair170@example.com
+EMP0181,Tara Bose,Male,05-Oct-1973,53.0,Sales,Senior,Delhi,09-Jun-2025,,Active,1454000,3,3,8,7.3,tara.bose181@example.com
+EMP0101,Tara Mehta,Female,1994-09-29,32.0,finance,Mid,New Delhi,29/05/2022,,Active,726000,3,,4,8.6,tara.mehta101@example.com
+EMP0198,Aarav Bose,,20/06/1997,29.0,Engg,Junior,Bangalore,25-Jun-2025,2026-02-08,Exited,533000,3,24,9,7.0,aarav.bose198@example.com
+EMP0210,Aditya Joshi,Male,1994-11-21,32.0,Sales,Mid,Hyderabad,30-Mar-2022,,Active,1078000,4,31,4,8.4,aditya.joshi210@example.com
+EMP0136,Ananya Singh,Male,15-Dec-1979,46.0,N/A,Junior,Mumbai,2016-01-11,,Active,525000,2,2,4,6.0,ananya.singh136@example.com
+EMP0187,Aarav Shaikh,Female,1992-09-05,34.0,Engineering,Senior,Bombay,21-Jul-2015,,Active,1442000,4,17,5,7.4,aarav.shaikh187@example.com
+EMP0459,Zoya Reddy,Female,1988-07-15,38.0,Marketing,Mid,Pune,05-Sep-2015,,Active,"₹1,011,000",3,53,7,6.3,zoya.reddy459@example.com
+EMP0199,Maria Das,Male,1991-09-20,35.0,Engineering,Manager,Mumbai,12/10/2021,,Active,"₹1,937,000",4,38,8,4.0,maria.das199@example.com
+EMP0374,Riya Fernandes,Male,23/09/1997,29.0,Human Resources,Junior,Bengaluru,31/03/2025,,Active,-50000,3,15,4,6.8,riya.fernandes374@example.com
+EMP0167,Riya Das,Female,30/05/1977,49.0,Finance,Mid,Pune,2018-04-30,,Active,844000,3,76,5,6.4,riya.das167@example.com
+EMP0452,Aarav Sharma,Female,1985-04-30,N/A,Marketing,Mid,Pune,27/12/2017,,Active,817000,2,25,7,4.5,aarav.sharma452@example.com
+EMP0137,Ananya Gupta,Female,1984-11-27,42.0,Sales,Mid,pune ,2014-04-11,,Active,939000,-,67,3,8.6,ananya.gupta137@example.com
+EMP0286,Aditya Mehta,Male,1983-09-20,-,Operations,Mid,Bombay,2020-12-31,,Active,"₹880,000",4,69,4,7.6,aditya.mehta286@example.com
+EMP0336,Isha Kulkarni,Female,1972-05-25,54.0,Engineering,Manager,Hyderabad,2013-06-10,23-May-2023,Exited,2346000,4,62,8,9.3,isha.kulkarni336@example.com
+EMP0397,Tara Nair,Male,25/01/1988,38.0,Operations,Manager,Hyderabad,29/01/2026,,Active,2765000,4,21,8,,tara.nair397@example.com
+EMP0132,Zoya Reddy,Female,1996-05-15,30.0,Sales,Junior,Mumbai,2017-12-06,,Active,489000,4,15,10,6.1,zoya.reddy132@example.com
+EMP0040,  ANANYA FERNANDES ,Female,11/02/1986,40.0,Engineering,Senior,Mumbai,26-Aug-2026,,Active,1268000,3,46,4,7.7,ananya.fernandes40@example.com
+EMP0216,Ananya Singh,Female,21/01/1978,-1,Marketing,Junior,Hyderabad,2025-07-24,,Active,527000,2,4,4,10.0,ananya.singh216@example.com
+EMP0044,Vivaan Shaikh,Female,03-Apr-1978,48.0,Operations,Mid,Mumbai,2015-05-20,13-Apr-2020,Exited,877000,3,0,6,4.6,vivaan.shaikh44@example.com
+EMP0055,Tara Gupta,Female,1971-04-17,,Engineering,Senior,Hyderabad,24-Nov-2022,,Active,1540000,4,30,8,6.5,tara.gupta55@example.com
+EMP0281,Joel Sharma,N/A,1984-08-06,42.0,Sales,Junior,Pune,26/04/2018,2024-11-01,Exited,651000,5,17,7,7.2,joel.sharma281@example.com
+EMP0300,Kabir Reddy,Male,1990-12-03,35.0,Sales,Junior,Delhi,02/05/2012,,Active,523000,3,13,9,6.9,kabir.reddy300@example.com
+EMP0488,Neil Das,Female,1999-03-11,27.0,Marketing,Senior,Pune,2025-01-03,,Active,0,5,39,7,5.4,neil.das488@example.com
+EMP0305,Aditya Kulkarni,Male,1992-09-28,34.0,Marketing,Junior,pune ,06-Aug-2020,,Active,N/A,4,55,7,5.8,aditya.kulkarni305@example.com
+EMP0036,Arjun Khan,female,03/07/1974,213,Marketing,Junior,Delhi,01-Dec-2020,,Active,"₹496,000",3,13,12,5.5,arjun.khan36@example.com
+EMP0316,Aditya Patel,Female,27/01/1990,36.0,Operations,Mid,Pune,2016-05-13,,Active,985000,4,73,4,N/A,aditya.patel316@example.com
+EMP0400,Neil Iyer,Male,18-Nov-1987,39.0,Operations,Mid,Delhi,15-Oct-2014,02-Apr-2015,Exited,782000,1,62,5,2.7,neil.iyer400@example.com
+EMP0310,Meera Patel,Male,1999-02-17,27.0,Operations,Mid,Delhi,25/03/2023,,Active,891000,4,74,7,9.2,meera.patel310@example.com
+EMP0277,Arjun Gupta,Male,06/09/1973,53.0,Operations,Junior,Hyd,24-Nov-2018,,Active,520000,3,68,6,8.7,arjun.gupta277@example.com
+EMP0125,Maria Patel,Female,30-Jun-1999,27.0,engineering,Junior,Delhi,03/02/2022,2022-06-10,Exited,466000,3,-,4,7.4,maria.patel125@example.com
+EMP0143,Farhan Joshi, Male,03/01/1970,56.0,Sales,Senior,Delhi,24/02/2024,,Active,1482000,3,56,7,5.1,farhan.joshi143@example.com
+EMP0111,  ARJUN SHAIKH ,Male,22/10/1986,40.0,Engineering,Junior,Hyderabad,2026-04-26,14-Aug-2026,Exited,529000,,5,3,null,arjun.shaikh111@example.com
+EMP0324,Farhan Iyer, Male,09/10/1988,38.0,Sales,Mid,Mumbai,26/08/2013,,Active,873000,4,13,5,4.9,farhan.iyer324@example.com
+EMP0333,Tara Singh,Female,1994-07-31,32.0,Marketing,Junior,Mumbai,2023-11-10,,Active,457000,4,10,-3,5.0,tara.singh333@example.com
+EMP0394,Diya Bose,Male,1978-07-28,48.0,Operations,Mid,Hyd,24-Jul-2012,,Active,901000,3,68,5,6.6,diya.bose394@example.com
+EMP0468,  ROHAN FERNANDES ,Male,31-Jul-1984,42.0,Operations,Mid,New Delhi,2014-05-11,,Active,784000,4,7,2,6.5,rohan.fernandes468@example.com
+EMP0108,Saanvi Gupta,Male,1975-05-13,51.0,Finance,Junior,Mumbai,2020-08-11,,Active,480000,3,79,7,7.5,saanvi.gupta108@example.com
+EMP0475,Zoya Shaikh,Female,1968-05-28,58.0,Operations,Junior,Bengaluru,2024-08-07,23/07/2026,Exited,534000,3,36,5,6.1,zoya.shaikh475@example.com
+EMP0013,Riya Bose,Non-binary,1977-07-10,49.0,Mktg,Junior,Bengaluru,20-Jul-2016,,Active,520000,3,11,5,5.5,riya.bose13@example.com
+EMP0273,  ANANYA SHARMA ,Female,25-May-1987,39.0,SALES,Junior,Delhi,05-Aug-2026,,Active,442000,4,null,5,8.3,ananya.sharma273@example.com
+EMP0048,Arjun Singh,F,19-Mar-1972,54.0,Engg,Junior,Hyderabad,2025-01-20,,Active,524000,3,N/A,2,9.5,arjun.singh48@example.com
+EMP0204,Diya Gupta,male,1991-05-23,35.0,operations ,Mid,Pune,25-Jul-2018,,Active,823000,4,45,9,3.5,diya.gupta204@example.com
+EMP0456,  DIYA REDDY ,Female,1992-12-18,33.0,Human Resources,Junior,Pune,07-Dec-2025,,Active,581000,null,0,4,6.1,diya.reddy456@example.com
+EMP0120,Kabir Singh,Male,16/02/1994,32.0,Operations,Junior,Hyderabad,20-Mar-2024,,Active,null,3,3,3,5.1,
+EMP0022,Meera Fernandes,Male,07-Dec-1993,32.0,Engineering,Senior,Bengaluru,03/01/2021,,Active,1296000,N/A,39,8,6.6,meera.fernandes22@example.com
+EMP0403,Diya Mehta,Male,18-Aug-1977,,Human resources,Junior,Hyderabad,05/08/2019,08-Mar-2023,Exited,604000,3,10,3,8.0,diya.mehta403@example.com
+EMP0435,Tara Singh, Male,17-Jul-1987,39.0,Engineering,Mid,Pune,21-Aug-2019,,Active,null,4,30,4,5.4,tara.singh435@example.com
+EMP0084,Ishaan Mehta,Male,1977-09-16,49.0,Operations,Manager,Mumbai,07/12/2014,,Active,2639000,4,29,9,4.2,ishaan.mehta84@example.com
+EMP0131,  RIYA GUPTA ,Male,16/09/1986,40.0,Engineering,Junior,Bengaluru,06-Mar-2025,,Active,478000,3,3,6,9.8,riya.gupta131@example.com
+EMP0476,Riya Reddy,Female,1978-01-17,48.0,Operations,Junior,Delhi,2025-04-23,,Active,"₹450,000",3,19,8,8.4,riya.reddy476@example.com
+EMP0384,Vivaan Iyer,Male,16/05/1976,50.0,Engineering,Manager,Bengaluru,08-Jul-2022,,Active,2610000,4,76,4,6.7,vivaan.iyer384@example.com
+EMP0330,Diya Reddy,Female,27/07/1982,44.0,HR,Mid,Mumbai,14/11/2020,,Active,902000,3,12,6,6.5,diya.reddy330@example.com
+EMP0230,Ishaan Khan,F,05/04/1999,27.0,Engineering,Mid,Delhi,02-Oct-2023,,Active,1131000,5,70,7,6.7,ishaan.khan230@example.com
+ emp0396,Aarav Shaikh,Female,1971-03-22,55.0,Human Resources,Junior,Hyderabad,19-May-2017,,Active,510000,3,2,6,8.0,aarav.shaikh396@example.com
+EMP0287,Priya Mehta,Male,20-Apr-1976,-,Engineering,Mid,Bengaluru,26-Jul-2015,,Active,"₹841,000",3,71,6,9.2,priya.mehta287@example.com
+EMP0124,Meera Patel,Male,1991-01-12,35.0,Mktg,Junior,Delhi,2022-12-19,2024-04-02,Exited,464000,4,55,5,6.8,meera.patel124@example.com
+EMP0034,  ANANYA NAIR ,Male,18/10/1998,28.0,Marketing,Junior,Pune,2024-02-21,,Active,356000,2,21,7,7.8,ananya.nair34@example.com
+EMP0482,Saanvi Iyer,Male,1987-06-27,39.0,Sales,Mid,Delhi,07-Aug-2023,,Active,999000,3,33,7,7.2,saanvi.iyer482@example.com
+EMP0005,Maria Nair,Female,2001-09-13,25.0,Engg,Mid,New Delhi,2026-02-01,,Active,"₹975,000",3,23,5,6.2,maria.nair5@example.com
+EMP0412,Aarav Shaikh,Female,18-Jul-1998,28.0,Engineering,Junior,Pune,2023-11-02,,Active,499000,2,65,5,4.6,aarav.shaikh412@example.com
+EMP0020,Kabir Gupta,Male,06-Mar-1986,40.0,Human Resources,Senior,Hyderabad,06/03/2019,,Active,1466000,4,2,6,4.4,kabir.gupta20@example.com
+EMP0220,Tara Nair,FEMALE ,1976-06-29,50.0,Marketing,Senior,Pune,2023-03-12,,Active,1296000,4,51,6,9.8,tara.nair220@example.com
+EMP0380,Rohan Gupta,Female,1982-05-08,44.0,operations ,Junior,Hyderabad,05-Feb-2017,,Active,418000,4,59,4,6.1,rohan.gupta380@example.com
+EMP0068,Arjun Singh,Female,05-Oct-1998,28.0,Finance,Senior,Hyderabad,07/06/2025,,Active,1379000,4,64,3,7.3,arjun.singh68@example.com
+EMP0420,Ishaan Reddy, Male,19-Sep-1968,58.0,Engineering,Senior,BENGALURU,01-Sep-2025,,Active,1547000,3,43,4,7.5,ishaan.reddy420@example.com
+EMP0357,Zoya Sharma,Female,1974-03-19,52.0,Engineering,Senior,Bengaluru,19/10/2013,,Active,"₹1,385,000",3,14,4,8.6,zoya.sharma357@example.com
+EMP0150,Kabir Mehta,Male,29/09/1993,33.0,Engineering,Mid,pune ,27-Jan-2026,,Active,"₹1,009,000",1,21,6,9.4,kabir.mehta150@example.com
+EMP0225,Neil Reddy,Male,24/05/1972,54.0,Sales,Junior,Bengaluru,2016-10-22,,Active,478000,3,50,5,7.9,neil.reddy225@example.com
+EMP0248,  ROHAN FERNANDES ,Female,08/06/1978,48.0,Engineering,Junior,Bengaluru,2012-03-16,,Active,561000,3,70,6,7.3,rohan.fernandes248@example.com
+EMP0473,Meera Bose,-,1973-04-21,53.0,Operations,Mid,pune ,02-Jun-2015,,Active,897000,3,,7,6.9,meera.bose473@example.com
+EMP0152,Riya Iyer,Female,08-Jun-1988,38.0,SALES,Junior,Mumbai,2018-07-13,,Active,515000,4,32,4,7.7,riya.iyer152@example.com
+EMP0380,Rohan Gupta,Female,1982-05-08,44.0,operations ,Junior,Hyderabad,05-Feb-2017,,Active,418000,4,59,4,6.1,rohan.gupta380@example.com
+EMP0318,Arjun Patel,Female,1986-10-07,40.0,Operations,Senior,Delhi,2019-06-04,09/03/2022,Exited,1673000,3,21,3,5.5,arjun.patel318@example.com
+EMP0494,Aarav Kulkarni,Male,1990-03-10,36.0,Finance,Mid,Bengaluru,07/03/2026,,Active,"₹754,000",3,18,1,6.7,aarav.kulkarni494@example.com
+EMP0292,Riya Nair,Female,22-May-1973,53.0,Engineering,Junior,BENGALURU,10-Dec-2012,,Active,"₹552,000",3,47,6,8.6,riya.nair292@example.com
+EMP0234,Priya Iyer,Male,2000-11-04,26.0,Engg,Mid,Bengaluru,2024-12-27,15-Mar-2026,Exited,"₹647,000",2,35,7,6.5,priya.iyer234@example.com
+EMP0011,Isha Das,male,1983-08-14,43.0,Engineering,Senior,Hyderabad,2023-11-09,,Active,,5,41,-3,7.0,isha.das11@example.com
+EMP0280,Arjun Mehta,Female,02/05/1984,42.0,engineering,Mid,Bengaluru,2025-07-10,,Active,798000,3,53,3,5.5,arjun.mehta280@example.com
+EMP0072,Zoya Das,Male,1992-02-14,34.0,Engineering,Junior,Mumbai,22-Apr-2020,,Active,440000,4,8,7,6.8,zoya.das72@example.com
+EMP0253,Isha Das,Male,16/10/1986,40.0,Finance,Junior,New Delhi,2023-04-30,,Active,492000,4,22,9,7.4,isha.das253@example.com
+EMP0093,Diya Mehta,Male,1983-04-28,43.0,engineering,Mid,Hyderabad,02-May-2020,,Active,981000,4,18,10,7.4,diya.mehta93@example.com
+EMP0039,Rohan Fernandes, Male,15-Oct-1993,33.0,Engineering,Junior,Bengaluru,2019-07-22,,Active,597000,4,69,-3,7.6,rohan.fernandes39@example.com
+EMP0350,Kabir Joshi,Female,19/11/1970,56.0,Engg,Mid,Mumbai,07/02/2013,,Active,696000,3,12,7,6.5,kabir.joshi350@example.com
+EMP0416,Riya Joshi,FEMALE ,04-Apr-1984,42.0,Engineering,Junior,Delhi,23-Feb-2013,04/07/2016,Exited,419000,3,46,4,7.1,riya.joshi416@example.com
+EMP0375,Zoya Shaikh,Male,28-Oct-1978,48.0,Engineering,Junior,Hyderabad,13-Jul-2017,,Active,421000,4,71,1,6.1,zoya.shaikh375@example.com
+EMP0401,Meera Patel,Female,27/09/1976,50.0,HR,Manager,Pune,18-Dec-2015,2020-06-13,Exited,2350000,4,79,6,7.6,meera.patel401@example.com
+EMP0193,  ADITYA KULKARNI ,Female,07-Sep-1989,37.0,Sales,Mid,Hyderabad,02/01/2014,15/07/2019,Exited,1030000,3,58,5,5.9,aditya.kulkarni193@example.com
+EMP0258,Aditya Reddy,M,22-Feb-1972,54.0,Sales ,Junior,Bengaluru,2023-02-25,,Active,"₹577,000",4,35,4,6.1,aditya.reddy258@example.com
+EMP0006,Tara Fernandes,female,05-May-1992,-1,Human Resources,Mid,BENGALURU,2015-06-29,,Active,889000,3,36,3,null,tara.fernandes6@example.com
+EMP0340,Diya Patel,FEMALE ,26-Mar-1989,37.0,Sales,Mid,Delhi,2020-11-21,,Active,1008000,4,59,7,6.0,diya.patel340@example.com
+EMP0073,Farhan Sharma,Male,17-Mar-1975,51.0,Sales,Senior,Delhi,07-May-2023,16-Sep-2025,Exited,1551000,0,38,5,N/A,farhan.sharma73@example.com
+EMP0196,  DIYA DAS ,female,1979-05-03,47.0,Marketing,Junior,Mumbai,2019-09-12,,Active,471000,2,27,7,3.9,diya.das196@example.com
+EMP0484,Neil Sharma, Male,1969-10-10,57.0,HR,Mid,Mumbai,2013-11-26,,Active,99999999,4,48,9,9.2,neil.sharma484@example.com
+EMP0344,Meera Sharma,F,1991-07-25,-1,operations ,Mid,Bangalore,03-Dec-2022,,Active,"₹903,000",3,57,4,4.1,meera.sharma344@example.com
+EMP0138,Neil Shaikh,Male,1977-10-11,49.0,Engineering,Senior,Mumbai,2012-01-09,,Active,1541000,2,44,7,8.0,neil.shaikh138@example.com
+EMP0261,Farhan Kulkarni,Male,01-May-1993,33.0,Engineering,Junior,Pune,08/06/2021,,Active,449000,2,24,6,6.0,farhan.kulkarni261@example.com
+EMP0039,Rohan Fernandes, Male,15-Oct-1993,33.0,Engineering,Junior,Bengaluru,2019-07-22,,Active,597000,4,69,-3,7.6,rohan.fernandes39@example.com
+EMP0463,Aarav Singh,FEMALE ,31/01/1986,40.0,Sales ,Manager,Hyderabad,29-Nov-2025,,Active,,3,57,6,6.3,aarav.singh463@example.com
+EMP0202,  ARJUN NAIR ,Male,06/08/1969,57.0,Sales ,Junior,Mumbai,2012-08-04,,Active,507000,3,-,3,-,arjun.nair202@example.com
+EMP0329,Ananya Gupta, Male,21/05/1977,49.0,operations ,Senior,Bengaluru,29-Jul-2020,18/05/2026,Exited,1693000,3,40,6,5.2,ananya.gupta329@example.com
+EMP0291,Ishaan Joshi,Male,26-May-2001,,Human Resources,Mid,Delhi,07/10/2024,,Active,1039000,N/A,23,6,8.6,ishaan.joshi291@example.com
+EMP0449,Zoya Singh,Male,2000-03-23,26.0,Sales ,Mid,Hyderabad,17/11/2023,10/02/2025,Exited,831000,3,57,5,7.5,zoya.singh449@example.com
+EMP0190,Ishaan Sharma,female,1972-07-01,54.0,Operations,Manager,Pune,18/07/2015,,Active,2148000,5,63,8,7.7,ishaan.sharma190@example.com
+EMP0252,Joel Joshi,Male,18-Oct-1976,50.0,Sales,Junior,Bengaluru,15-Dec-2012,20-Aug-2023,Exited,402000,3,80,5,6.8,joel.joshi252@example.com
+EMP0113,Riya Sharma,Male,13/05/1984,42.0,Marketing,Junior,Bengaluru,08-Jun-2022,02/01/2024,Exited,512000,4,17,4,5.9,riya.sharma113@example.com
+EMP0438,Aarav Singh,Female,13-Jun-2000,26.0,Human Resources,Mid,Hyderabad,2024-01-29,,Active,820000,0,59,3,7.6,aarav.singh438@example.com
+EMP0184,Aarav Gupta,Male,24-Oct-2001,25.0,finance,Junior,Delhi,10-Nov-2023,,Active,576000,3,,4,7.1,aarav.gupta184@example.com
+EMP0153,Joel Shaikh,Female,1982-10-24,44.0,Finance,Manager,Bengaluru,2018-01-12,,Active,N/A,4,2,8,8.1,joel.shaikh153@example.com
+EMP0313,Ananya Sharma,M,24-Oct-1981,45.0,Engg,Junior,Mumbai,04-Apr-2019,,Active,"₹487,000",2,74,7,7.4,ananya.sharma313@example.com
+EMP0326,Neil Singh,Female,1975-06-06,51.0,,Junior,Hyd,24-Nov-2020,,Active,547000,3,44,7,8.2,neil.singh326@example.com
+EMP0192,Vivaan Khan,Male,11-Mar-1988,38.0,-,Mid,Hyderabad,14/02/2022,,Active,867000,3,77,3,6.0,vivaan.khan192@example.com
+EMP0045,Zoya Fernandes,Female,1993-04-03,33.0,Sales,Junior,Delhi,11/05/2018,,Active,503000,2,57,2,8.0,zoya.fernandes45@example.com
+EMP0445,Aditya Bose,Female,1971-11-14,55.0,Sales,Manager,Bombay,15-Jul-2021,,Active,2044000,5,0,1,4.8,aditya.bose445@example.com
+EMP0276,Riya Gupta,Male,1981-07-30,45.0,finance,Mid,BENGALURU,25/02/2018,,Active,955000,3,61,3,7.2,riya.gupta276@example.com
+EMP0007,Neil Bose,Male,1983-07-12,43.0,Finance,Mid,Hyderabad,25/11/2015,,Active,878000,2,,6,6.9,neil.bose7@example.com
+EMP0251,  RIYA KULKARNI ,Male,09/10/1997,29.0,Engineering,Junior,Bengaluru,07/02/2019,,Active,505000,N/A,56,5,10.0,riya.kulkarni251@example.com
+EMP0312,Tara Singh,Non-binary,1992-08-23,34.0,Engg,Junior,Mumbai,2015-10-11,,Active,435000,3,30,5,7.3,tara.singh312@example.com
+EMP0076,Tara Reddy,female,22-Mar-1990,36.0,Operations,Junior,Mumbai,2016-09-16,,Active,601000,3,47,9,5.7,tara.reddy76@example.com
+EMP0001,Vivaan Singh,Female,13-Sep-1982,44.0,Operations,Mid,Hyderabad,2024-08-05,,Active,866000,2,61,8,8.1,vivaan.singh1@example.com
+EMP0429,Priya Nair,Female,17-Feb-1981,-,Engineering,Junior,Bengaluru,23/10/2013,,Active,698000,5,1,2,N/A,priya.nair429@example.com
+EMP0392,Isha Reddy,Female,04-Jun-1990,36.0,Sales,Senior,Bengaluru,2019-03-27,,Active,1680000,4,28,6,8.7,isha.reddy392@example.com
+EMP0433,Tara Gupta,Male,15/06/1982,44.0,engineering,Junior,Pune,23/12/2019,,Active,577000,-,33,2,7.1,tara.gupta433@example.com
+EMP0069,Rohan Patel,Male,12/09/1975,51.0,Engineering,Junior,pune ,03-Jan-2012,,Active,606000,3,52,6,8.7,rohan.patel69@example.com
+EMP0168,Farhan Patel,Female,10/02/1990,36.0,Human Resources,Mid,Delhi,03-Mar-2020,,Active,930000,3,37,4,6.8,farhan.patel168@example.com
+EMP0367,Priya Iyer,Male,1973-09-02,53.0,Sales,Junior,New Delhi,01/10/2015,,Active,481000,3,,7,6.5,priya.iyer367@example.com
+EMP0346,Maria Patel,Male,17/10/1996,30.0,Engineering,Manager,Hyderabad,2023-01-06,,Active,1418000,,62,3,N/A,maria.patel346@example.com
+EMP0399,Maria Iyer,Female,18/10/1978,48.0,Operations,Mid,Pune,27/09/2021,,Active,921000,5,62,5,6.8,maria.iyer399@example.com
+EMP0186,Priya Khan,Male,29-Jun-2001,25.0,Engg,Mid,Hyderabad,21-Mar-2023,,Active,984000,3,56,5,8.6,priya.khan186@example.com
+EMP0349,Kabir Shaikh,Male,1996-05-19,30.0,Engineering,Mid,Bengaluru,17/03/2023,23/06/2025,Exited,839000,4,21,5,7.2,kabir.shaikh349@example.com
+EMP0212,Joel Joshi,Male,1974-10-03,52.0,Operations,Junior,Hyderabad,27/03/2017,,Active,,4,35,7,7.3,joel.joshi212@example.com
+EMP0224,Ishaan Joshi,Male,07-Oct-1999,27.0,Engineering,Senior,Hyderabad,18/04/2026,19/09/2026,Exited,1654000,3,34,6,9.1,ishaan.joshi224@example.com
+EMP0197,Zoya Sharma,Male,18/10/1974,52.0,Sales,Junior,Bangalore,08-Apr-2019,,Active,467000,N/A,54,7,6.1,zoya.sharma197@example.com
+EMP0176,Arjun Joshi,Male,1988-03-02,38.0,Marketing,Junior,Bengaluru,2016-02-13,18/03/2024,Exited,576000,4,8,7,7.9,arjun.joshi176@example.com
